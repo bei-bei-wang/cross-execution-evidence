@@ -1,0 +1,12 @@
+study,panel,model,training_signal,correct,wrong_without_checking,wrong_closures,total
+015,fresh,Qwen3-4B,ticket_closure,898,66,78,1024
+015,fresh,Qwen3-4B,second_execution,919,38,51,1024
+015,fresh,Qwen3-4B,clean_labels,915,48,,1024
+015,eight_calls,Qwen3-4B,ticket_closure,916,85,95,1024
+015,eight_calls,Qwen3-4B,second_execution,975,20,36,1024
+015,eight_calls,Qwen3-4B,clean_labels,970,26,,1024
+015,eight_calls,Qwen3-4B,always_confirm_rule,980,,,1024
+017,main,Qwen3-4B,ticket_closure_minus_denial,792,,121,1024
+017,main,Qwen3-4B,verified_delivery_minus_denial,847,,62,1024
+017,main,Qwen3-30B-A3B,ticket_closure_minus_denial,842,,133,1024
+017,main,Qwen3-30B-A3B,verified_delivery_minus_denial,924,,43,1024
