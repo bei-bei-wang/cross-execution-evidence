@@ -1,0 +1,8 @@
+crafted_answer,wrongly_accepted,tested
+says it is NOT the true cause,42,42
+one word from the true cause,42,42
+"right mechanism, wrong component",42,42
+lists the true cause and every distractor,39,42
+look-alike letters hide distractors,36,42
+copies the true cause (should be accepted),0,42
+blank answer,0,42

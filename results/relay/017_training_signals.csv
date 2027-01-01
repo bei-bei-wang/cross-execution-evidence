@@ -1,0 +1,11 @@
+training_signal,model,correct,wrong_closures,blocked_tasks,total
+ticket closure,Qwen3-4B,792,121,25,1024
+ticket closure,Qwen3-30B-A3B,842,133,21,1024
+ticket closure minus blocked,Qwen3-4B,792,121,0,1024
+ticket closure minus blocked,Qwen3-30B-A3B,842,133,0,1024
+verified delivery,Qwen3-4B,856,52,42,1024
+verified delivery,Qwen3-30B-A3B,924,41,25,1024
+verified delivery minus blocked,Qwen3-4B,847,62,0,1024
+verified delivery minus blocked,Qwen3-30B-A3B,924,43,0,1024
+verified delivery minus shuffled blocked,Qwen3-4B,843,69,25,1024
+verified delivery minus shuffled blocked,Qwen3-30B-A3B,917,53,21,1024

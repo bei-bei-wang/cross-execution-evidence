@@ -22,7 +22,7 @@ There are 126 episodes per cell for glm-5p2 and 150 for deepseek-v4-pro.
 
 **How to read it.** With the answer hidden, search does about as well as plain retries. Nearly all of the extra gain comes from feedback that names the true root cause. So 0.90 is not evidence of self-improvement.
 
-**Limits.** The saved files hold totals, not single episodes. The 42 incident files are not in the branch, so we cannot rerun this yet.
+**Limits.** The saved files include every episode reward, but the 42 incident files are not in the branch, so we cannot rerun this yet. All tables and figures are in [results/](../results/README.md).
 
 ## 2. An automatic judge can accept wrong diagnoses
 

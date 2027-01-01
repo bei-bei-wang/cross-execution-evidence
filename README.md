@@ -14,6 +14,8 @@ Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 
 ## Read in this order
 
+**Start with [results/](results/README.md): every useful result as tables and figures.**
+
 1. [docs/evidence.md](docs/evidence.md): each claim, its numbers and its limits
 2. [docs/plan.md](docs/plan.md): dates, open experiments and decisions
 3. [docs/sources.md](docs/sources.md): which Relay studies we use, and which we leave out

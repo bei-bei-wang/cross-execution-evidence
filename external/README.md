@@ -16,4 +16,4 @@ judge_probe_results.json was named probe_results.json in the original.
 
 - **Websites, dashboards, audio and cloud setup scripts** in the two SRE repos: not needed for the paper.
 - **The 150,000 scripted incidents** linked from infra-ops-agent: generated from templates. We regenerated 15,000 and every one succeeds, so there are no false successes to study.
-- **The slides** ([deck](https://docs.google.com/presentation/d/1ddZRiSR7LuaOdduseHVj-0rukcP2C_WkyHxSnGzYh5g/edit), [backup deck](https://docs.google.com/presentation/d/1IjH_6CuvG0h5ptQowDEx7zH0t6uBUtlNYckYDoN2DaI/edit), [Gamma](https://gamma.app/docs/SRE-Degrees-j03uabm890u358h)): the useful results are in [docs/sre.md](../docs/sre.md).
+- **The slides** ([deck](https://docs.google.com/presentation/d/1ddZRiSR7LuaOdduseHVj-0rukcP2C_WkyHxSnGzYh5g/edit), [backup deck](https://docs.google.com/presentation/d/1IjH_6CuvG0h5ptQowDEx7zH0t6uBUtlNYckYDoN2DaI/edit), [Gamma](https://gamma.app/docs/SRE-Degrees-j03uabm890u358h)): their results are copied into [results/](../results/README.md), section 9.

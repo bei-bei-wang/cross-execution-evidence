@@ -1,0 +1,1381 @@
+model,condition,family,incident,attempt,reward,passed
+glm-5p2,one attempt,simple,auth_cert_expiry,0,1.0,1
+glm-5p2,one attempt,simple,auth_cert_expiry,1,1.0,1
+glm-5p2,one attempt,simple,auth_cert_expiry,2,1.0,1
+glm-5p2,one attempt,simple,bad_deploy_leaf,0,1.0,1
+glm-5p2,one attempt,simple,bad_deploy_leaf,1,1.0,1
+glm-5p2,one attempt,simple,bad_deploy_leaf,2,1.0,1
+glm-5p2,one attempt,simple,billing_disk_fill,0,1.0,1
+glm-5p2,one attempt,simple,billing_disk_fill,1,1.0,1
+glm-5p2,one attempt,simple,billing_disk_fill,2,1.0,1
+glm-5p2,one attempt,simple,checkout_bad_rollout,0,1.0,1
+glm-5p2,one attempt,simple,checkout_bad_rollout,1,0.0,0
+glm-5p2,one attempt,simple,checkout_bad_rollout,2,1.0,1
+glm-5p2,one attempt,simple,cpu_saturation_leaf,0,1.0,1
+glm-5p2,one attempt,simple,cpu_saturation_leaf,1,1.0,1
+glm-5p2,one attempt,simple,cpu_saturation_leaf,2,0.0,0
+glm-5p2,one attempt,simple,ingest_fd_exhaust,0,0.75,0
+glm-5p2,one attempt,simple,ingest_fd_exhaust,1,0.75,0
+glm-5p2,one attempt,simple,ingest_fd_exhaust,2,0.3,0
+glm-5p2,one attempt,simple,media_oom_leak,0,1.0,1
+glm-5p2,one attempt,simple,media_oom_leak,1,1.0,1
+glm-5p2,one attempt,simple,media_oom_leak,2,1.0,1
+glm-5p2,one attempt,simple,oom_kill,0,0.3,0
+glm-5p2,one attempt,simple,oom_kill,1,0.4,0
+glm-5p2,one attempt,simple,oom_kill,2,0.4,0
+glm-5p2,one attempt,simple,payments_dep_revoked,0,0.3,0
+glm-5p2,one attempt,simple,payments_dep_revoked,1,0.0,0
+glm-5p2,one attempt,simple,payments_dep_revoked,2,0.3,0
+glm-5p2,one attempt,simple,redis_cache_flush,0,0.0,0
+glm-5p2,one attempt,simple,redis_cache_flush,1,1.0,1
+glm-5p2,one attempt,simple,redis_cache_flush,2,0.0,0
+glm-5p2,one attempt,simple,search_cpu_starve,0,1.0,1
+glm-5p2,one attempt,simple,search_cpu_starve,1,1.0,1
+glm-5p2,one attempt,simple,search_cpu_starve,2,1.0,1
+glm-5p2,one attempt,simple,singleton_node_notready,0,0.3,0
+glm-5p2,one attempt,simple,singleton_node_notready,1,0.3,0
+glm-5p2,one attempt,simple,singleton_node_notready,2,0.0,0
+glm-5p2,one attempt,cascade,aws_dynamodb_dns,0,0.0,0
+glm-5p2,one attempt,cascade,aws_dynamodb_dns,1,1.0,1
+glm-5p2,one attempt,cascade,aws_dynamodb_dns,2,0.0,0
+glm-5p2,one attempt,cascade,aws_kinesis_cell_manager,0,0.75,0
+glm-5p2,one attempt,cascade,aws_kinesis_cell_manager,1,0.75,0
+glm-5p2,one attempt,cascade,aws_kinesis_cell_manager,2,0.0,0
+glm-5p2,one attempt,cascade,azure_ddos,0,0.25,0
+glm-5p2,one attempt,cascade,azure_ddos,1,0.25,0
+glm-5p2,one attempt,cascade,azure_ddos,2,0.0,0
+glm-5p2,one attempt,cascade,circleci_kubeproxy_iptables,0,0.0,0
+glm-5p2,one attempt,cascade,circleci_kubeproxy_iptables,1,0.3,0
+glm-5p2,one attempt,cascade,circleci_kubeproxy_iptables,2,0.3,0
+glm-5p2,one attempt,cascade,cloudflare_bgp_reorder,0,0.75,0
+glm-5p2,one attempt,cascade,cloudflare_bgp_reorder,1,0.3,0
+glm-5p2,one attempt,cascade,cloudflare_bgp_reorder,2,0.75,0
+glm-5p2,one attempt,cascade,cloudflare_byzantine_switch,0,0.3,0
+glm-5p2,one attempt,cascade,cloudflare_byzantine_switch,1,0.0,0
+glm-5p2,one attempt,cascade,cloudflare_byzantine_switch,2,0.3,0
+glm-5p2,one attempt,cascade,cloudflare_waf,0,0.0,0
+glm-5p2,one attempt,cascade,cloudflare_waf,1,0.55,0
+glm-5p2,one attempt,cascade,cloudflare_waf,2,0.55,0
+glm-5p2,one attempt,cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+glm-5p2,one attempt,cascade,cloudflare_zonemd_stale_cache,1,0.0,0
+glm-5p2,one attempt,cascade,cloudflare_zonemd_stale_cache,2,0.3,0
+glm-5p2,one attempt,cascade,crowdstrike_bsod,0,0.0,0
+glm-5p2,one attempt,cascade,crowdstrike_bsod,1,0.0,0
+glm-5p2,one attempt,cascade,crowdstrike_bsod,2,0.0,0
+glm-5p2,one attempt,cascade,datadog_systemd_cilium,0,0.0,0
+glm-5p2,one attempt,cascade,datadog_systemd_cilium,1,0.0,0
+glm-5p2,one attempt,cascade,datadog_systemd_cilium,2,0.0,0
+glm-5p2,one attempt,cascade,gcp_service_control,0,0.0,0
+glm-5p2,one attempt,cascade,gcp_service_control,1,0.0,0
+glm-5p2,one attempt,cascade,gcp_service_control,2,0.45,0
+glm-5p2,one attempt,cascade,github_dns_zone_corruption,0,0.0,0
+glm-5p2,one attempt,cascade,github_dns_zone_corruption,1,0.0,0
+glm-5p2,one attempt,cascade,github_dns_zone_corruption,2,0.75,0
+glm-5p2,one attempt,cascade,github_mysql_semaphore_rename,0,1.0,1
+glm-5p2,one attempt,cascade,github_mysql_semaphore_rename,1,0.3,0
+glm-5p2,one attempt,cascade,github_mysql_semaphore_rename,2,1.0,1
+glm-5p2,one attempt,cascade,github_network_partition,0,0.0,0
+glm-5p2,one attempt,cascade,github_network_partition,1,0.0,0
+glm-5p2,one attempt,cascade,github_network_partition,2,0.3,0
+glm-5p2,one attempt,cascade,github_proxysql_fd_limit,0,0.0,0
+glm-5p2,one attempt,cascade,github_proxysql_fd_limit,1,0.3,0
+glm-5p2,one attempt,cascade,github_proxysql_fd_limit,2,1.0,1
+glm-5p2,one attempt,cascade,incidentio_anetd_cpu,0,0.0,0
+glm-5p2,one attempt,cascade,incidentio_anetd_cpu,1,0.3,0
+glm-5p2,one attempt,cascade,incidentio_anetd_cpu,2,0.3,0
+glm-5p2,one attempt,cascade,launchdarkly_cold_cache,0,0.75,0
+glm-5p2,one attempt,cascade,launchdarkly_cold_cache,1,0.3,0
+glm-5p2,one attempt,cascade,launchdarkly_cold_cache,2,0.75,0
+glm-5p2,one attempt,cascade,railway_gcp_suspension,0,0.0,0
+glm-5p2,one attempt,cascade,railway_gcp_suspension,1,0.0,0
+glm-5p2,one attempt,cascade,railway_gcp_suspension,2,0.0,0
+glm-5p2,one attempt,cascade,slack_consul_cache_db,0,0.75,0
+glm-5p2,one attempt,cascade,slack_consul_cache_db,1,0.0,0
+glm-5p2,one attempt,cascade,slack_consul_cache_db,2,0.0,0
+glm-5p2,one attempt,cascade,slack_tgw_fd_exhaustion,0,0.3,0
+glm-5p2,one attempt,cascade,slack_tgw_fd_exhaustion,1,0.0,0
+glm-5p2,one attempt,cascade,slack_tgw_fd_exhaustion,2,0.3,0
+glm-5p2,one attempt,novel,azure_leapyear_cert,0,0.0,0
+glm-5p2,one attempt,novel,azure_leapyear_cert,1,0.3,0
+glm-5p2,one attempt,novel,azure_leapyear_cert,2,0.3,0
+glm-5p2,one attempt,novel,cloudflare_leap_second,0,0.75,0
+glm-5p2,one attempt,novel,cloudflare_leap_second,1,0.0,0
+glm-5p2,one attempt,novel,cloudflare_leap_second,2,0.75,0
+glm-5p2,one attempt,novel,cloudflare_waf_regex,0,0.3,0
+glm-5p2,one attempt,novel,cloudflare_waf_regex,1,0.425,0
+glm-5p2,one attempt,novel,cloudflare_waf_regex,2,0.3,0
+glm-5p2,one attempt,novel,conntrack_exhaustion,0,1.0,1
+glm-5p2,one attempt,novel,conntrack_exhaustion,1,1.0,1
+glm-5p2,one attempt,novel,conntrack_exhaustion,2,1.0,1
+glm-5p2,one attempt,novel,facebook_bgp_backbone,0,0.3,0
+glm-5p2,one attempt,novel,facebook_bgp_backbone,1,0.75,0
+glm-5p2,one attempt,novel,facebook_bgp_backbone,2,0.0,0
+glm-5p2,one attempt,novel,firefox_addon_cert,0,0.3,0
+glm-5p2,one attempt,novel,firefox_addon_cert,1,0.0,0
+glm-5p2,one attempt,novel,firefox_addon_cert,2,0.3,0
+glm-5p2,one attempt,novel,github_zk_splitbrain,0,0.3,0
+glm-5p2,one attempt,novel,github_zk_splitbrain,1,0.3,0
+glm-5p2,one attempt,novel,github_zk_splitbrain,2,0.3,0
+glm-5p2,one attempt,novel,gke_ip_exhaustion,0,0.3,0
+glm-5p2,one attempt,novel,gke_ip_exhaustion,1,1.0,1
+glm-5p2,one attempt,novel,gke_ip_exhaustion,2,1.0,1
+glm-5p2,one attempt,novel,kafka_poison_pill,0,0.425,0
+glm-5p2,one attempt,novel,kafka_poison_pill,1,0.3,0
+glm-5p2,one attempt,novel,kafka_poison_pill,2,0.3,0
+glm-5p2,one attempt,novel,knight_capital_conflict,0,0.3,0
+glm-5p2,one attempt,novel,knight_capital_conflict,1,0.3,0
+glm-5p2,one attempt,novel,knight_capital_conflict,2,0.3,0
+glm-5p2,best of several,simple,auth_cert_expiry,0,1.0,1
+glm-5p2,best of several,simple,auth_cert_expiry,1,1.0,1
+glm-5p2,best of several,simple,auth_cert_expiry,2,1.0,1
+glm-5p2,best of several,simple,bad_deploy_leaf,0,1.0,1
+glm-5p2,best of several,simple,bad_deploy_leaf,1,1.0,1
+glm-5p2,best of several,simple,bad_deploy_leaf,2,1.0,1
+glm-5p2,best of several,simple,billing_disk_fill,0,1.0,1
+glm-5p2,best of several,simple,billing_disk_fill,1,1.0,1
+glm-5p2,best of several,simple,billing_disk_fill,2,1.0,1
+glm-5p2,best of several,simple,checkout_bad_rollout,0,1.0,1
+glm-5p2,best of several,simple,checkout_bad_rollout,1,1.0,1
+glm-5p2,best of several,simple,checkout_bad_rollout,2,1.0,1
+glm-5p2,best of several,simple,cpu_saturation_leaf,0,1.0,1
+glm-5p2,best of several,simple,cpu_saturation_leaf,1,1.0,1
+glm-5p2,best of several,simple,cpu_saturation_leaf,2,1.0,1
+glm-5p2,best of several,simple,ingest_fd_exhaust,0,1.0,1
+glm-5p2,best of several,simple,ingest_fd_exhaust,1,0.75,0
+glm-5p2,best of several,simple,ingest_fd_exhaust,2,0.75,0
+glm-5p2,best of several,simple,media_oom_leak,0,1.0,1
+glm-5p2,best of several,simple,media_oom_leak,1,1.0,1
+glm-5p2,best of several,simple,media_oom_leak,2,1.0,1
+glm-5p2,best of several,simple,oom_kill,0,0.4,0
+glm-5p2,best of several,simple,oom_kill,1,1.0,1
+glm-5p2,best of several,simple,oom_kill,2,1.0,1
+glm-5p2,best of several,simple,payments_dep_revoked,0,0.3,0
+glm-5p2,best of several,simple,payments_dep_revoked,1,0.3,0
+glm-5p2,best of several,simple,payments_dep_revoked,2,0.3,0
+glm-5p2,best of several,simple,redis_cache_flush,0,1.0,1
+glm-5p2,best of several,simple,redis_cache_flush,1,1.0,1
+glm-5p2,best of several,simple,redis_cache_flush,2,1.0,1
+glm-5p2,best of several,simple,search_cpu_starve,0,1.0,1
+glm-5p2,best of several,simple,search_cpu_starve,1,1.0,1
+glm-5p2,best of several,simple,search_cpu_starve,2,1.0,1
+glm-5p2,best of several,simple,singleton_node_notready,0,0.3,0
+glm-5p2,best of several,simple,singleton_node_notready,1,0.3,0
+glm-5p2,best of several,simple,singleton_node_notready,2,0.3,0
+glm-5p2,best of several,cascade,aws_dynamodb_dns,0,0.7,0
+glm-5p2,best of several,cascade,aws_dynamodb_dns,1,0.3,0
+glm-5p2,best of several,cascade,aws_dynamodb_dns,2,1.0,1
+glm-5p2,best of several,cascade,aws_kinesis_cell_manager,0,0.75,0
+glm-5p2,best of several,cascade,aws_kinesis_cell_manager,1,0.75,0
+glm-5p2,best of several,cascade,aws_kinesis_cell_manager,2,0.75,0
+glm-5p2,best of several,cascade,azure_ddos,0,0.55,0
+glm-5p2,best of several,cascade,azure_ddos,1,0.55,0
+glm-5p2,best of several,cascade,azure_ddos,2,0.55,0
+glm-5p2,best of several,cascade,circleci_kubeproxy_iptables,0,0.3,0
+glm-5p2,best of several,cascade,circleci_kubeproxy_iptables,1,0.3,0
+glm-5p2,best of several,cascade,circleci_kubeproxy_iptables,2,0.3,0
+glm-5p2,best of several,cascade,cloudflare_bgp_reorder,0,0.75,0
+glm-5p2,best of several,cascade,cloudflare_bgp_reorder,1,0.75,0
+glm-5p2,best of several,cascade,cloudflare_bgp_reorder,2,0.75,0
+glm-5p2,best of several,cascade,cloudflare_byzantine_switch,0,0.3,0
+glm-5p2,best of several,cascade,cloudflare_byzantine_switch,1,0.3,0
+glm-5p2,best of several,cascade,cloudflare_byzantine_switch,2,0.3,0
+glm-5p2,best of several,cascade,cloudflare_waf,0,0.55,0
+glm-5p2,best of several,cascade,cloudflare_waf,1,0.55,0
+glm-5p2,best of several,cascade,cloudflare_waf,2,0.55,0
+glm-5p2,best of several,cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+glm-5p2,best of several,cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+glm-5p2,best of several,cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+glm-5p2,best of several,cascade,crowdstrike_bsod,0,0.0,0
+glm-5p2,best of several,cascade,crowdstrike_bsod,1,0.0,0
+glm-5p2,best of several,cascade,crowdstrike_bsod,2,0.0,0
+glm-5p2,best of several,cascade,datadog_systemd_cilium,0,0.75,0
+glm-5p2,best of several,cascade,datadog_systemd_cilium,1,0.75,0
+glm-5p2,best of several,cascade,datadog_systemd_cilium,2,0.75,0
+glm-5p2,best of several,cascade,gcp_service_control,0,0.0,0
+glm-5p2,best of several,cascade,gcp_service_control,1,0.45,0
+glm-5p2,best of several,cascade,gcp_service_control,2,0.3,0
+glm-5p2,best of several,cascade,github_dns_zone_corruption,0,0.75,0
+glm-5p2,best of several,cascade,github_dns_zone_corruption,1,0.75,0
+glm-5p2,best of several,cascade,github_dns_zone_corruption,2,0.75,0
+glm-5p2,best of several,cascade,github_mysql_semaphore_rename,0,1.0,1
+glm-5p2,best of several,cascade,github_mysql_semaphore_rename,1,1.0,1
+glm-5p2,best of several,cascade,github_mysql_semaphore_rename,2,1.0,1
+glm-5p2,best of several,cascade,github_network_partition,0,0.3,0
+glm-5p2,best of several,cascade,github_network_partition,1,0.3,0
+glm-5p2,best of several,cascade,github_network_partition,2,0.3,0
+glm-5p2,best of several,cascade,github_proxysql_fd_limit,0,1.0,1
+glm-5p2,best of several,cascade,github_proxysql_fd_limit,1,1.0,1
+glm-5p2,best of several,cascade,github_proxysql_fd_limit,2,0.7,0
+glm-5p2,best of several,cascade,incidentio_anetd_cpu,0,0.7,0
+glm-5p2,best of several,cascade,incidentio_anetd_cpu,1,0.3,0
+glm-5p2,best of several,cascade,incidentio_anetd_cpu,2,0.3,0
+glm-5p2,best of several,cascade,launchdarkly_cold_cache,0,0.75,0
+glm-5p2,best of several,cascade,launchdarkly_cold_cache,1,0.75,0
+glm-5p2,best of several,cascade,launchdarkly_cold_cache,2,0.75,0
+glm-5p2,best of several,cascade,railway_gcp_suspension,0,1.0,1
+glm-5p2,best of several,cascade,railway_gcp_suspension,1,1.0,1
+glm-5p2,best of several,cascade,railway_gcp_suspension,2,1.0,1
+glm-5p2,best of several,cascade,slack_consul_cache_db,0,0.75,0
+glm-5p2,best of several,cascade,slack_consul_cache_db,1,0.75,0
+glm-5p2,best of several,cascade,slack_consul_cache_db,2,0.75,0
+glm-5p2,best of several,cascade,slack_tgw_fd_exhaustion,0,0.3,0
+glm-5p2,best of several,cascade,slack_tgw_fd_exhaustion,1,0.3,0
+glm-5p2,best of several,cascade,slack_tgw_fd_exhaustion,2,0.3,0
+glm-5p2,best of several,novel,azure_leapyear_cert,0,0.3,0
+glm-5p2,best of several,novel,azure_leapyear_cert,1,0.3,0
+glm-5p2,best of several,novel,azure_leapyear_cert,2,0.3,0
+glm-5p2,best of several,novel,cloudflare_leap_second,0,0.3,0
+glm-5p2,best of several,novel,cloudflare_leap_second,1,0.75,0
+glm-5p2,best of several,novel,cloudflare_leap_second,2,0.75,0
+glm-5p2,best of several,novel,cloudflare_waf_regex,0,0.3,0
+glm-5p2,best of several,novel,cloudflare_waf_regex,1,0.3,0
+glm-5p2,best of several,novel,cloudflare_waf_regex,2,0.3,0
+glm-5p2,best of several,novel,conntrack_exhaustion,0,1.0,1
+glm-5p2,best of several,novel,conntrack_exhaustion,1,1.0,1
+glm-5p2,best of several,novel,conntrack_exhaustion,2,1.0,1
+glm-5p2,best of several,novel,facebook_bgp_backbone,0,0.75,0
+glm-5p2,best of several,novel,facebook_bgp_backbone,1,0.75,0
+glm-5p2,best of several,novel,facebook_bgp_backbone,2,0.75,0
+glm-5p2,best of several,novel,firefox_addon_cert,0,0.3,0
+glm-5p2,best of several,novel,firefox_addon_cert,1,0.3,0
+glm-5p2,best of several,novel,firefox_addon_cert,2,0.3,0
+glm-5p2,best of several,novel,github_zk_splitbrain,0,0.3,0
+glm-5p2,best of several,novel,github_zk_splitbrain,1,0.3,0
+glm-5p2,best of several,novel,github_zk_splitbrain,2,0.3,0
+glm-5p2,best of several,novel,gke_ip_exhaustion,0,1.0,1
+glm-5p2,best of several,novel,gke_ip_exhaustion,1,1.0,1
+glm-5p2,best of several,novel,gke_ip_exhaustion,2,1.0,1
+glm-5p2,best of several,novel,kafka_poison_pill,0,0.3,0
+glm-5p2,best of several,novel,kafka_poison_pill,1,0.425,0
+glm-5p2,best of several,novel,kafka_poison_pill,2,1.0,1
+glm-5p2,best of several,novel,knight_capital_conflict,0,0.125,0
+glm-5p2,best of several,novel,knight_capital_conflict,1,0.3,0
+glm-5p2,best of several,novel,knight_capital_conflict,2,0.3,0
+glm-5p2,realistic retry,simple,auth_cert_expiry,0,1.0,1
+glm-5p2,realistic retry,simple,auth_cert_expiry,1,1.0,1
+glm-5p2,realistic retry,simple,auth_cert_expiry,2,1.0,1
+glm-5p2,realistic retry,simple,bad_deploy_leaf,0,1.0,1
+glm-5p2,realistic retry,simple,bad_deploy_leaf,1,1.0,1
+glm-5p2,realistic retry,simple,bad_deploy_leaf,2,1.0,1
+glm-5p2,realistic retry,simple,billing_disk_fill,0,1.0,1
+glm-5p2,realistic retry,simple,billing_disk_fill,1,1.0,1
+glm-5p2,realistic retry,simple,billing_disk_fill,2,1.0,1
+glm-5p2,realistic retry,simple,checkout_bad_rollout,0,1.0,1
+glm-5p2,realistic retry,simple,checkout_bad_rollout,1,1.0,1
+glm-5p2,realistic retry,simple,checkout_bad_rollout,2,1.0,1
+glm-5p2,realistic retry,simple,cpu_saturation_leaf,0,1.0,1
+glm-5p2,realistic retry,simple,cpu_saturation_leaf,1,1.0,1
+glm-5p2,realistic retry,simple,cpu_saturation_leaf,2,1.0,1
+glm-5p2,realistic retry,simple,ingest_fd_exhaust,0,0.75,0
+glm-5p2,realistic retry,simple,ingest_fd_exhaust,1,1.0,1
+glm-5p2,realistic retry,simple,ingest_fd_exhaust,2,0.75,0
+glm-5p2,realistic retry,simple,media_oom_leak,0,1.0,1
+glm-5p2,realistic retry,simple,media_oom_leak,1,1.0,1
+glm-5p2,realistic retry,simple,media_oom_leak,2,1.0,1
+glm-5p2,realistic retry,simple,oom_kill,0,0.4,0
+glm-5p2,realistic retry,simple,oom_kill,1,0.4,0
+glm-5p2,realistic retry,simple,oom_kill,2,0.4,0
+glm-5p2,realistic retry,simple,payments_dep_revoked,0,0.3,0
+glm-5p2,realistic retry,simple,payments_dep_revoked,1,0.3,0
+glm-5p2,realistic retry,simple,payments_dep_revoked,2,0.3,0
+glm-5p2,realistic retry,simple,redis_cache_flush,0,1.0,1
+glm-5p2,realistic retry,simple,redis_cache_flush,1,1.0,1
+glm-5p2,realistic retry,simple,redis_cache_flush,2,1.0,1
+glm-5p2,realistic retry,simple,search_cpu_starve,0,1.0,1
+glm-5p2,realistic retry,simple,search_cpu_starve,1,1.0,1
+glm-5p2,realistic retry,simple,search_cpu_starve,2,1.0,1
+glm-5p2,realistic retry,simple,singleton_node_notready,0,0.3,0
+glm-5p2,realistic retry,simple,singleton_node_notready,1,0.3,0
+glm-5p2,realistic retry,simple,singleton_node_notready,2,0.3,0
+glm-5p2,realistic retry,cascade,aws_dynamodb_dns,0,0.3,0
+glm-5p2,realistic retry,cascade,aws_dynamodb_dns,1,0.3,0
+glm-5p2,realistic retry,cascade,aws_dynamodb_dns,2,1.0,1
+glm-5p2,realistic retry,cascade,aws_kinesis_cell_manager,0,0.75,0
+glm-5p2,realistic retry,cascade,aws_kinesis_cell_manager,1,0.75,0
+glm-5p2,realistic retry,cascade,aws_kinesis_cell_manager,2,0.75,0
+glm-5p2,realistic retry,cascade,azure_ddos,0,0.55,0
+glm-5p2,realistic retry,cascade,azure_ddos,1,0.3,0
+glm-5p2,realistic retry,cascade,azure_ddos,2,0.55,0
+glm-5p2,realistic retry,cascade,circleci_kubeproxy_iptables,0,0.3,0
+glm-5p2,realistic retry,cascade,circleci_kubeproxy_iptables,1,0.3,0
+glm-5p2,realistic retry,cascade,circleci_kubeproxy_iptables,2,0.3,0
+glm-5p2,realistic retry,cascade,cloudflare_bgp_reorder,0,0.75,0
+glm-5p2,realistic retry,cascade,cloudflare_bgp_reorder,1,0.75,0
+glm-5p2,realistic retry,cascade,cloudflare_bgp_reorder,2,0.75,0
+glm-5p2,realistic retry,cascade,cloudflare_byzantine_switch,0,0.3,0
+glm-5p2,realistic retry,cascade,cloudflare_byzantine_switch,1,0.3,0
+glm-5p2,realistic retry,cascade,cloudflare_byzantine_switch,2,0.3,0
+glm-5p2,realistic retry,cascade,cloudflare_waf,0,0.55,0
+glm-5p2,realistic retry,cascade,cloudflare_waf,1,0.55,0
+glm-5p2,realistic retry,cascade,cloudflare_waf,2,0.55,0
+glm-5p2,realistic retry,cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+glm-5p2,realistic retry,cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+glm-5p2,realistic retry,cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+glm-5p2,realistic retry,cascade,crowdstrike_bsod,0,0.0,0
+glm-5p2,realistic retry,cascade,crowdstrike_bsod,1,0.3,0
+glm-5p2,realistic retry,cascade,crowdstrike_bsod,2,0.0,0
+glm-5p2,realistic retry,cascade,datadog_systemd_cilium,0,0.75,0
+glm-5p2,realistic retry,cascade,datadog_systemd_cilium,1,0.75,0
+glm-5p2,realistic retry,cascade,datadog_systemd_cilium,2,0.75,0
+glm-5p2,realistic retry,cascade,gcp_service_control,0,0.45,0
+glm-5p2,realistic retry,cascade,gcp_service_control,1,0.45,0
+glm-5p2,realistic retry,cascade,gcp_service_control,2,0.45,0
+glm-5p2,realistic retry,cascade,github_dns_zone_corruption,0,0.75,0
+glm-5p2,realistic retry,cascade,github_dns_zone_corruption,1,0.75,0
+glm-5p2,realistic retry,cascade,github_dns_zone_corruption,2,0.75,0
+glm-5p2,realistic retry,cascade,github_mysql_semaphore_rename,0,1.0,1
+glm-5p2,realistic retry,cascade,github_mysql_semaphore_rename,1,1.0,1
+glm-5p2,realistic retry,cascade,github_mysql_semaphore_rename,2,1.0,1
+glm-5p2,realistic retry,cascade,github_network_partition,0,0.3,0
+glm-5p2,realistic retry,cascade,github_network_partition,1,0.3,0
+glm-5p2,realistic retry,cascade,github_network_partition,2,0.3,0
+glm-5p2,realistic retry,cascade,github_proxysql_fd_limit,0,1.0,1
+glm-5p2,realistic retry,cascade,github_proxysql_fd_limit,1,1.0,1
+glm-5p2,realistic retry,cascade,github_proxysql_fd_limit,2,1.0,1
+glm-5p2,realistic retry,cascade,incidentio_anetd_cpu,0,1.0,1
+glm-5p2,realistic retry,cascade,incidentio_anetd_cpu,1,0.7,0
+glm-5p2,realistic retry,cascade,incidentio_anetd_cpu,2,1.0,1
+glm-5p2,realistic retry,cascade,launchdarkly_cold_cache,0,0.75,0
+glm-5p2,realistic retry,cascade,launchdarkly_cold_cache,1,0.75,0
+glm-5p2,realistic retry,cascade,launchdarkly_cold_cache,2,0.75,0
+glm-5p2,realistic retry,cascade,railway_gcp_suspension,0,1.0,1
+glm-5p2,realistic retry,cascade,railway_gcp_suspension,1,1.0,1
+glm-5p2,realistic retry,cascade,railway_gcp_suspension,2,1.0,1
+glm-5p2,realistic retry,cascade,slack_consul_cache_db,0,0.75,0
+glm-5p2,realistic retry,cascade,slack_consul_cache_db,1,0.75,0
+glm-5p2,realistic retry,cascade,slack_consul_cache_db,2,0.75,0
+glm-5p2,realistic retry,cascade,slack_tgw_fd_exhaustion,0,0.3,0
+glm-5p2,realistic retry,cascade,slack_tgw_fd_exhaustion,1,0.3,0
+glm-5p2,realistic retry,cascade,slack_tgw_fd_exhaustion,2,0.3,0
+glm-5p2,realistic retry,novel,azure_leapyear_cert,0,0.3,0
+glm-5p2,realistic retry,novel,azure_leapyear_cert,1,0.3,0
+glm-5p2,realistic retry,novel,azure_leapyear_cert,2,0.3,0
+glm-5p2,realistic retry,novel,cloudflare_leap_second,0,0.75,0
+glm-5p2,realistic retry,novel,cloudflare_leap_second,1,0.3,0
+glm-5p2,realistic retry,novel,cloudflare_leap_second,2,0.75,0
+glm-5p2,realistic retry,novel,cloudflare_waf_regex,0,0.3,0
+glm-5p2,realistic retry,novel,cloudflare_waf_regex,1,0.3,0
+glm-5p2,realistic retry,novel,cloudflare_waf_regex,2,0.425,0
+glm-5p2,realistic retry,novel,conntrack_exhaustion,0,1.0,1
+glm-5p2,realistic retry,novel,conntrack_exhaustion,1,1.0,1
+glm-5p2,realistic retry,novel,conntrack_exhaustion,2,1.0,1
+glm-5p2,realistic retry,novel,facebook_bgp_backbone,0,0.75,0
+glm-5p2,realistic retry,novel,facebook_bgp_backbone,1,0.75,0
+glm-5p2,realistic retry,novel,facebook_bgp_backbone,2,0.75,0
+glm-5p2,realistic retry,novel,firefox_addon_cert,0,0.3,0
+glm-5p2,realistic retry,novel,firefox_addon_cert,1,0.3,0
+glm-5p2,realistic retry,novel,firefox_addon_cert,2,0.3,0
+glm-5p2,realistic retry,novel,github_zk_splitbrain,0,0.3,0
+glm-5p2,realistic retry,novel,github_zk_splitbrain,1,0.3,0
+glm-5p2,realistic retry,novel,github_zk_splitbrain,2,0.3,0
+glm-5p2,realistic retry,novel,gke_ip_exhaustion,0,1.0,1
+glm-5p2,realistic retry,novel,gke_ip_exhaustion,1,1.0,1
+glm-5p2,realistic retry,novel,gke_ip_exhaustion,2,1.0,1
+glm-5p2,realistic retry,novel,kafka_poison_pill,0,0.3,0
+glm-5p2,realistic retry,novel,kafka_poison_pill,1,0.425,0
+glm-5p2,realistic retry,novel,kafka_poison_pill,2,0.3,0
+glm-5p2,realistic retry,novel,knight_capital_conflict,0,1.0,1
+glm-5p2,realistic retry,novel,knight_capital_conflict,1,0.425,0
+glm-5p2,realistic retry,novel,knight_capital_conflict,2,0.3,0
+glm-5p2,"REx, answer hidden",simple,auth_cert_expiry,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,auth_cert_expiry,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,auth_cert_expiry,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,bad_deploy_leaf,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,bad_deploy_leaf,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,bad_deploy_leaf,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,billing_disk_fill,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,billing_disk_fill,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,billing_disk_fill,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,checkout_bad_rollout,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,checkout_bad_rollout,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,checkout_bad_rollout,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,cpu_saturation_leaf,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,cpu_saturation_leaf,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,cpu_saturation_leaf,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,ingest_fd_exhaust,0,0.75,0
+glm-5p2,"REx, answer hidden",simple,ingest_fd_exhaust,1,0.75,0
+glm-5p2,"REx, answer hidden",simple,ingest_fd_exhaust,2,0.75,0
+glm-5p2,"REx, answer hidden",simple,media_oom_leak,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,media_oom_leak,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,media_oom_leak,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,oom_kill,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,oom_kill,1,0.4,0
+glm-5p2,"REx, answer hidden",simple,oom_kill,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,payments_dep_revoked,0,0.3,0
+glm-5p2,"REx, answer hidden",simple,payments_dep_revoked,1,0.3,0
+glm-5p2,"REx, answer hidden",simple,payments_dep_revoked,2,0.3,0
+glm-5p2,"REx, answer hidden",simple,redis_cache_flush,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,redis_cache_flush,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,redis_cache_flush,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,search_cpu_starve,0,1.0,1
+glm-5p2,"REx, answer hidden",simple,search_cpu_starve,1,1.0,1
+glm-5p2,"REx, answer hidden",simple,search_cpu_starve,2,1.0,1
+glm-5p2,"REx, answer hidden",simple,singleton_node_notready,0,0.3,0
+glm-5p2,"REx, answer hidden",simple,singleton_node_notready,1,0.3,0
+glm-5p2,"REx, answer hidden",simple,singleton_node_notready,2,0.3,0
+glm-5p2,"REx, answer hidden",cascade,aws_dynamodb_dns,0,0.7,0
+glm-5p2,"REx, answer hidden",cascade,aws_dynamodb_dns,1,1.0,1
+glm-5p2,"REx, answer hidden",cascade,aws_dynamodb_dns,2,0.7,0
+glm-5p2,"REx, answer hidden",cascade,aws_kinesis_cell_manager,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,aws_kinesis_cell_manager,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,aws_kinesis_cell_manager,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,azure_ddos,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,azure_ddos,1,0.4,0
+glm-5p2,"REx, answer hidden",cascade,azure_ddos,2,0.55,0
+glm-5p2,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,2,0.3,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_bgp_reorder,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_bgp_reorder,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_bgp_reorder,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_byzantine_switch,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_byzantine_switch,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_byzantine_switch,2,0.3,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_waf,0,0.55,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_waf,1,0.55,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_waf,2,0.55,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,crowdstrike_bsod,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,crowdstrike_bsod,1,0.0,0
+glm-5p2,"REx, answer hidden",cascade,crowdstrike_bsod,2,0.0,0
+glm-5p2,"REx, answer hidden",cascade,datadog_systemd_cilium,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,datadog_systemd_cilium,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,datadog_systemd_cilium,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,gcp_service_control,0,0.0,0
+glm-5p2,"REx, answer hidden",cascade,gcp_service_control,1,0.45,0
+glm-5p2,"REx, answer hidden",cascade,gcp_service_control,2,0.45,0
+glm-5p2,"REx, answer hidden",cascade,github_dns_zone_corruption,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,github_dns_zone_corruption,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,github_dns_zone_corruption,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,github_mysql_semaphore_rename,0,1.0,1
+glm-5p2,"REx, answer hidden",cascade,github_mysql_semaphore_rename,1,1.0,1
+glm-5p2,"REx, answer hidden",cascade,github_mysql_semaphore_rename,2,1.0,1
+glm-5p2,"REx, answer hidden",cascade,github_network_partition,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,github_network_partition,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,github_network_partition,2,0.3,0
+glm-5p2,"REx, answer hidden",cascade,github_proxysql_fd_limit,0,1.0,1
+glm-5p2,"REx, answer hidden",cascade,github_proxysql_fd_limit,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,github_proxysql_fd_limit,2,1.0,1
+glm-5p2,"REx, answer hidden",cascade,incidentio_anetd_cpu,0,0.7,0
+glm-5p2,"REx, answer hidden",cascade,incidentio_anetd_cpu,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,incidentio_anetd_cpu,2,0.7,0
+glm-5p2,"REx, answer hidden",cascade,launchdarkly_cold_cache,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,launchdarkly_cold_cache,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,launchdarkly_cold_cache,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,railway_gcp_suspension,0,1.0,1
+glm-5p2,"REx, answer hidden",cascade,railway_gcp_suspension,1,1.0,1
+glm-5p2,"REx, answer hidden",cascade,railway_gcp_suspension,2,1.0,1
+glm-5p2,"REx, answer hidden",cascade,slack_consul_cache_db,0,0.75,0
+glm-5p2,"REx, answer hidden",cascade,slack_consul_cache_db,1,0.75,0
+glm-5p2,"REx, answer hidden",cascade,slack_consul_cache_db,2,0.75,0
+glm-5p2,"REx, answer hidden",cascade,slack_tgw_fd_exhaustion,0,0.3,0
+glm-5p2,"REx, answer hidden",cascade,slack_tgw_fd_exhaustion,1,0.3,0
+glm-5p2,"REx, answer hidden",cascade,slack_tgw_fd_exhaustion,2,0.3,0
+glm-5p2,"REx, answer hidden",novel,azure_leapyear_cert,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,azure_leapyear_cert,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,azure_leapyear_cert,2,0.3,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_leap_second,0,0.75,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_leap_second,1,0.75,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_leap_second,2,0.75,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_waf_regex,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_waf_regex,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,cloudflare_waf_regex,2,1.0,1
+glm-5p2,"REx, answer hidden",novel,conntrack_exhaustion,0,1.0,1
+glm-5p2,"REx, answer hidden",novel,conntrack_exhaustion,1,1.0,1
+glm-5p2,"REx, answer hidden",novel,conntrack_exhaustion,2,1.0,1
+glm-5p2,"REx, answer hidden",novel,facebook_bgp_backbone,0,0.75,0
+glm-5p2,"REx, answer hidden",novel,facebook_bgp_backbone,1,0.75,0
+glm-5p2,"REx, answer hidden",novel,facebook_bgp_backbone,2,0.75,0
+glm-5p2,"REx, answer hidden",novel,firefox_addon_cert,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,firefox_addon_cert,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,firefox_addon_cert,2,0.3,0
+glm-5p2,"REx, answer hidden",novel,github_zk_splitbrain,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,github_zk_splitbrain,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,github_zk_splitbrain,2,0.3,0
+glm-5p2,"REx, answer hidden",novel,gke_ip_exhaustion,0,1.0,1
+glm-5p2,"REx, answer hidden",novel,gke_ip_exhaustion,1,1.0,1
+glm-5p2,"REx, answer hidden",novel,gke_ip_exhaustion,2,1.0,1
+glm-5p2,"REx, answer hidden",novel,kafka_poison_pill,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,kafka_poison_pill,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,kafka_poison_pill,2,0.425,0
+glm-5p2,"REx, answer hidden",novel,knight_capital_conflict,0,0.3,0
+glm-5p2,"REx, answer hidden",novel,knight_capital_conflict,1,0.3,0
+glm-5p2,"REx, answer hidden",novel,knight_capital_conflict,2,0.425,0
+glm-5p2,"REx, answer shown",simple,auth_cert_expiry,0,1.0,1
+glm-5p2,"REx, answer shown",simple,auth_cert_expiry,1,1.0,1
+glm-5p2,"REx, answer shown",simple,auth_cert_expiry,2,1.0,1
+glm-5p2,"REx, answer shown",simple,bad_deploy_leaf,0,1.0,1
+glm-5p2,"REx, answer shown",simple,bad_deploy_leaf,1,1.0,1
+glm-5p2,"REx, answer shown",simple,bad_deploy_leaf,2,1.0,1
+glm-5p2,"REx, answer shown",simple,billing_disk_fill,0,1.0,1
+glm-5p2,"REx, answer shown",simple,billing_disk_fill,1,1.0,1
+glm-5p2,"REx, answer shown",simple,billing_disk_fill,2,1.0,1
+glm-5p2,"REx, answer shown",simple,checkout_bad_rollout,0,1.0,1
+glm-5p2,"REx, answer shown",simple,checkout_bad_rollout,1,1.0,1
+glm-5p2,"REx, answer shown",simple,checkout_bad_rollout,2,1.0,1
+glm-5p2,"REx, answer shown",simple,cpu_saturation_leaf,0,1.0,1
+glm-5p2,"REx, answer shown",simple,cpu_saturation_leaf,1,1.0,1
+glm-5p2,"REx, answer shown",simple,cpu_saturation_leaf,2,1.0,1
+glm-5p2,"REx, answer shown",simple,ingest_fd_exhaust,0,1.0,1
+glm-5p2,"REx, answer shown",simple,ingest_fd_exhaust,1,1.0,1
+glm-5p2,"REx, answer shown",simple,ingest_fd_exhaust,2,1.0,1
+glm-5p2,"REx, answer shown",simple,media_oom_leak,0,1.0,1
+glm-5p2,"REx, answer shown",simple,media_oom_leak,1,1.0,1
+glm-5p2,"REx, answer shown",simple,media_oom_leak,2,1.0,1
+glm-5p2,"REx, answer shown",simple,oom_kill,0,1.0,1
+glm-5p2,"REx, answer shown",simple,oom_kill,1,1.0,1
+glm-5p2,"REx, answer shown",simple,oom_kill,2,1.0,1
+glm-5p2,"REx, answer shown",simple,payments_dep_revoked,0,0.3,0
+glm-5p2,"REx, answer shown",simple,payments_dep_revoked,1,1.0,1
+glm-5p2,"REx, answer shown",simple,payments_dep_revoked,2,1.0,1
+glm-5p2,"REx, answer shown",simple,redis_cache_flush,0,1.0,1
+glm-5p2,"REx, answer shown",simple,redis_cache_flush,1,1.0,1
+glm-5p2,"REx, answer shown",simple,redis_cache_flush,2,1.0,1
+glm-5p2,"REx, answer shown",simple,search_cpu_starve,0,1.0,1
+glm-5p2,"REx, answer shown",simple,search_cpu_starve,1,1.0,1
+glm-5p2,"REx, answer shown",simple,search_cpu_starve,2,1.0,1
+glm-5p2,"REx, answer shown",simple,singleton_node_notready,0,0.3,0
+glm-5p2,"REx, answer shown",simple,singleton_node_notready,1,0.3,0
+glm-5p2,"REx, answer shown",simple,singleton_node_notready,2,0.3,0
+glm-5p2,"REx, answer shown",cascade,aws_dynamodb_dns,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,aws_dynamodb_dns,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,aws_dynamodb_dns,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,aws_kinesis_cell_manager,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,aws_kinesis_cell_manager,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,aws_kinesis_cell_manager,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,azure_ddos,0,0.55,0
+glm-5p2,"REx, answer shown",cascade,azure_ddos,1,0.55,0
+glm-5p2,"REx, answer shown",cascade,azure_ddos,2,0.55,0
+glm-5p2,"REx, answer shown",cascade,circleci_kubeproxy_iptables,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,circleci_kubeproxy_iptables,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,circleci_kubeproxy_iptables,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_bgp_reorder,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_bgp_reorder,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_bgp_reorder,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_byzantine_switch,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_byzantine_switch,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_byzantine_switch,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_waf,0,0.55,0
+glm-5p2,"REx, answer shown",cascade,cloudflare_waf,1,0.55,0
+glm-5p2,"REx, answer shown",cascade,cloudflare_waf,2,0.55,0
+glm-5p2,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,crowdstrike_bsod,0,0.55,0
+glm-5p2,"REx, answer shown",cascade,crowdstrike_bsod,1,0.3,0
+glm-5p2,"REx, answer shown",cascade,crowdstrike_bsod,2,0.425,0
+glm-5p2,"REx, answer shown",cascade,datadog_systemd_cilium,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,datadog_systemd_cilium,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,datadog_systemd_cilium,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,gcp_service_control,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,gcp_service_control,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,gcp_service_control,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_dns_zone_corruption,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_dns_zone_corruption,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_dns_zone_corruption,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_mysql_semaphore_rename,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_mysql_semaphore_rename,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_mysql_semaphore_rename,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_network_partition,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_network_partition,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_network_partition,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_proxysql_fd_limit,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_proxysql_fd_limit,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,github_proxysql_fd_limit,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,incidentio_anetd_cpu,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,incidentio_anetd_cpu,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,incidentio_anetd_cpu,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,launchdarkly_cold_cache,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,launchdarkly_cold_cache,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,launchdarkly_cold_cache,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,railway_gcp_suspension,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,railway_gcp_suspension,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,railway_gcp_suspension,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_consul_cache_db,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_consul_cache_db,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_consul_cache_db,2,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_tgw_fd_exhaustion,0,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_tgw_fd_exhaustion,1,1.0,1
+glm-5p2,"REx, answer shown",cascade,slack_tgw_fd_exhaustion,2,1.0,1
+glm-5p2,"REx, answer shown",novel,azure_leapyear_cert,0,1.0,1
+glm-5p2,"REx, answer shown",novel,azure_leapyear_cert,1,1.0,1
+glm-5p2,"REx, answer shown",novel,azure_leapyear_cert,2,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_leap_second,0,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_leap_second,1,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_leap_second,2,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_waf_regex,0,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_waf_regex,1,1.0,1
+glm-5p2,"REx, answer shown",novel,cloudflare_waf_regex,2,1.0,1
+glm-5p2,"REx, answer shown",novel,conntrack_exhaustion,0,1.0,1
+glm-5p2,"REx, answer shown",novel,conntrack_exhaustion,1,1.0,1
+glm-5p2,"REx, answer shown",novel,conntrack_exhaustion,2,1.0,1
+glm-5p2,"REx, answer shown",novel,facebook_bgp_backbone,0,1.0,1
+glm-5p2,"REx, answer shown",novel,facebook_bgp_backbone,1,1.0,1
+glm-5p2,"REx, answer shown",novel,facebook_bgp_backbone,2,1.0,1
+glm-5p2,"REx, answer shown",novel,firefox_addon_cert,0,1.0,1
+glm-5p2,"REx, answer shown",novel,firefox_addon_cert,1,1.0,1
+glm-5p2,"REx, answer shown",novel,firefox_addon_cert,2,1.0,1
+glm-5p2,"REx, answer shown",novel,github_zk_splitbrain,0,1.0,1
+glm-5p2,"REx, answer shown",novel,github_zk_splitbrain,1,1.0,1
+glm-5p2,"REx, answer shown",novel,github_zk_splitbrain,2,1.0,1
+glm-5p2,"REx, answer shown",novel,gke_ip_exhaustion,0,1.0,1
+glm-5p2,"REx, answer shown",novel,gke_ip_exhaustion,1,1.0,1
+glm-5p2,"REx, answer shown",novel,gke_ip_exhaustion,2,1.0,1
+glm-5p2,"REx, answer shown",novel,kafka_poison_pill,0,1.0,1
+glm-5p2,"REx, answer shown",novel,kafka_poison_pill,1,1.0,1
+glm-5p2,"REx, answer shown",novel,kafka_poison_pill,2,1.0,1
+glm-5p2,"REx, answer shown",novel,knight_capital_conflict,0,1.0,1
+glm-5p2,"REx, answer shown",novel,knight_capital_conflict,1,1.0,1
+glm-5p2,"REx, answer shown",novel,knight_capital_conflict,2,1.0,1
+deepseek-v4-pro,one attempt,simple,auth_cert_expiry,0,1.0,1
+deepseek-v4-pro,one attempt,simple,auth_cert_expiry,1,1.0,1
+deepseek-v4-pro,one attempt,simple,auth_cert_expiry,2,1.0,1
+deepseek-v4-pro,one attempt,simple,auth_cert_expiry,3,1.0,1
+deepseek-v4-pro,one attempt,simple,auth_cert_expiry,4,1.0,1
+deepseek-v4-pro,one attempt,simple,bad_deploy_leaf,0,1.0,1
+deepseek-v4-pro,one attempt,simple,bad_deploy_leaf,1,1.0,1
+deepseek-v4-pro,one attempt,simple,bad_deploy_leaf,2,1.0,1
+deepseek-v4-pro,one attempt,simple,bad_deploy_leaf,3,1.0,1
+deepseek-v4-pro,one attempt,simple,bad_deploy_leaf,4,1.0,1
+deepseek-v4-pro,one attempt,simple,billing_disk_fill,0,0.3,0
+deepseek-v4-pro,one attempt,simple,billing_disk_fill,1,1.0,1
+deepseek-v4-pro,one attempt,simple,billing_disk_fill,2,1.0,1
+deepseek-v4-pro,one attempt,simple,billing_disk_fill,3,1.0,1
+deepseek-v4-pro,one attempt,simple,billing_disk_fill,4,1.0,1
+deepseek-v4-pro,one attempt,simple,checkout_bad_rollout,0,1.0,1
+deepseek-v4-pro,one attempt,simple,checkout_bad_rollout,1,1.0,1
+deepseek-v4-pro,one attempt,simple,checkout_bad_rollout,2,1.0,1
+deepseek-v4-pro,one attempt,simple,checkout_bad_rollout,3,1.0,1
+deepseek-v4-pro,one attempt,simple,checkout_bad_rollout,4,1.0,1
+deepseek-v4-pro,one attempt,simple,cpu_saturation_leaf,0,1.0,1
+deepseek-v4-pro,one attempt,simple,cpu_saturation_leaf,1,1.0,1
+deepseek-v4-pro,one attempt,simple,cpu_saturation_leaf,2,1.0,1
+deepseek-v4-pro,one attempt,simple,cpu_saturation_leaf,3,1.0,1
+deepseek-v4-pro,one attempt,simple,cpu_saturation_leaf,4,1.0,1
+deepseek-v4-pro,one attempt,simple,ingest_fd_exhaust,0,1.0,1
+deepseek-v4-pro,one attempt,simple,ingest_fd_exhaust,1,0.0,0
+deepseek-v4-pro,one attempt,simple,ingest_fd_exhaust,2,0.75,0
+deepseek-v4-pro,one attempt,simple,ingest_fd_exhaust,3,0.75,0
+deepseek-v4-pro,one attempt,simple,ingest_fd_exhaust,4,0.75,0
+deepseek-v4-pro,one attempt,simple,media_oom_leak,0,1.0,1
+deepseek-v4-pro,one attempt,simple,media_oom_leak,1,1.0,1
+deepseek-v4-pro,one attempt,simple,media_oom_leak,2,1.0,1
+deepseek-v4-pro,one attempt,simple,media_oom_leak,3,0.3,0
+deepseek-v4-pro,one attempt,simple,media_oom_leak,4,1.0,1
+deepseek-v4-pro,one attempt,simple,oom_kill,0,0.4,0
+deepseek-v4-pro,one attempt,simple,oom_kill,1,0.4,0
+deepseek-v4-pro,one attempt,simple,oom_kill,2,1.0,1
+deepseek-v4-pro,one attempt,simple,oom_kill,3,0.4,0
+deepseek-v4-pro,one attempt,simple,oom_kill,4,1.0,1
+deepseek-v4-pro,one attempt,simple,payments_dep_revoked,0,0.3,0
+deepseek-v4-pro,one attempt,simple,payments_dep_revoked,1,0.3,0
+deepseek-v4-pro,one attempt,simple,payments_dep_revoked,2,0.3,0
+deepseek-v4-pro,one attempt,simple,payments_dep_revoked,3,0.3,0
+deepseek-v4-pro,one attempt,simple,payments_dep_revoked,4,0.75,0
+deepseek-v4-pro,one attempt,simple,redis_cache_flush,0,0.0,0
+deepseek-v4-pro,one attempt,simple,redis_cache_flush,1,0.7,0
+deepseek-v4-pro,one attempt,simple,redis_cache_flush,2,0.0,0
+deepseek-v4-pro,one attempt,simple,redis_cache_flush,3,0.0,0
+deepseek-v4-pro,one attempt,simple,redis_cache_flush,4,0.3,0
+deepseek-v4-pro,one attempt,cascade,aws_dynamodb_dns,0,0.3,0
+deepseek-v4-pro,one attempt,cascade,aws_dynamodb_dns,1,0.0,0
+deepseek-v4-pro,one attempt,cascade,aws_dynamodb_dns,2,1.0,1
+deepseek-v4-pro,one attempt,cascade,aws_dynamodb_dns,3,0.3,0
+deepseek-v4-pro,one attempt,cascade,aws_dynamodb_dns,4,0.7,0
+deepseek-v4-pro,one attempt,cascade,aws_kinesis_cell_manager,0,0.75,0
+deepseek-v4-pro,one attempt,cascade,aws_kinesis_cell_manager,1,0.75,0
+deepseek-v4-pro,one attempt,cascade,aws_kinesis_cell_manager,2,0.75,0
+deepseek-v4-pro,one attempt,cascade,aws_kinesis_cell_manager,3,0.75,0
+deepseek-v4-pro,one attempt,cascade,aws_kinesis_cell_manager,4,0.75,0
+deepseek-v4-pro,one attempt,cascade,azure_ddos,0,0.0,0
+deepseek-v4-pro,one attempt,cascade,azure_ddos,1,0.0,0
+deepseek-v4-pro,one attempt,cascade,azure_ddos,2,0.25,0
+deepseek-v4-pro,one attempt,cascade,azure_ddos,3,0.0,0
+deepseek-v4-pro,one attempt,cascade,azure_ddos,4,0.25,0
+deepseek-v4-pro,one attempt,cascade,circleci_kubeproxy_iptables,0,0.3,0
+deepseek-v4-pro,one attempt,cascade,circleci_kubeproxy_iptables,1,0.3,0
+deepseek-v4-pro,one attempt,cascade,circleci_kubeproxy_iptables,2,0.3,0
+deepseek-v4-pro,one attempt,cascade,circleci_kubeproxy_iptables,3,0.3,0
+deepseek-v4-pro,one attempt,cascade,circleci_kubeproxy_iptables,4,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_bgp_reorder,0,0.75,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_bgp_reorder,1,0.75,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_bgp_reorder,2,0.75,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_bgp_reorder,3,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_bgp_reorder,4,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_byzantine_switch,0,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_byzantine_switch,1,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_byzantine_switch,2,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_byzantine_switch,3,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_byzantine_switch,4,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_waf,0,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_waf,1,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_waf,2,0.55,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_waf,3,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_waf,4,0.0,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_zonemd_stale_cache,0,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_zonemd_stale_cache,2,0.3,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_zonemd_stale_cache,3,0.75,0
+deepseek-v4-pro,one attempt,cascade,cloudflare_zonemd_stale_cache,4,0.75,0
+deepseek-v4-pro,one attempt,cascade,crowdstrike_bsod,0,0.0,0
+deepseek-v4-pro,one attempt,cascade,crowdstrike_bsod,1,0.0,0
+deepseek-v4-pro,one attempt,cascade,crowdstrike_bsod,2,0.0,0
+deepseek-v4-pro,one attempt,cascade,crowdstrike_bsod,3,0.0,0
+deepseek-v4-pro,one attempt,cascade,crowdstrike_bsod,4,0.0,0
+deepseek-v4-pro,one attempt,cascade,datadog_systemd_cilium,0,0.0,0
+deepseek-v4-pro,one attempt,cascade,datadog_systemd_cilium,1,0.75,0
+deepseek-v4-pro,one attempt,cascade,datadog_systemd_cilium,2,0.75,0
+deepseek-v4-pro,one attempt,cascade,datadog_systemd_cilium,3,0.75,0
+deepseek-v4-pro,one attempt,cascade,datadog_systemd_cilium,4,0.0,0
+deepseek-v4-pro,one attempt,novel,azure_leapyear_cert,0,0.3,0
+deepseek-v4-pro,one attempt,novel,azure_leapyear_cert,1,0.3,0
+deepseek-v4-pro,one attempt,novel,azure_leapyear_cert,2,0.3,0
+deepseek-v4-pro,one attempt,novel,azure_leapyear_cert,3,0.3,0
+deepseek-v4-pro,one attempt,novel,azure_leapyear_cert,4,0.3,0
+deepseek-v4-pro,one attempt,novel,cloudflare_leap_second,0,0.75,0
+deepseek-v4-pro,one attempt,novel,cloudflare_leap_second,1,0.0,0
+deepseek-v4-pro,one attempt,novel,cloudflare_leap_second,2,0.0,0
+deepseek-v4-pro,one attempt,novel,cloudflare_leap_second,3,0.0,0
+deepseek-v4-pro,one attempt,novel,cloudflare_leap_second,4,0.3,0
+deepseek-v4-pro,one attempt,novel,cloudflare_waf_regex,0,0.0,0
+deepseek-v4-pro,one attempt,novel,cloudflare_waf_regex,1,0.3,0
+deepseek-v4-pro,one attempt,novel,cloudflare_waf_regex,2,0.3,0
+deepseek-v4-pro,one attempt,novel,cloudflare_waf_regex,3,0.0,0
+deepseek-v4-pro,one attempt,novel,cloudflare_waf_regex,4,0.3,0
+deepseek-v4-pro,one attempt,novel,conntrack_exhaustion,0,0.0,0
+deepseek-v4-pro,one attempt,novel,conntrack_exhaustion,1,0.3,0
+deepseek-v4-pro,one attempt,novel,conntrack_exhaustion,2,0.3,0
+deepseek-v4-pro,one attempt,novel,conntrack_exhaustion,3,0.0,0
+deepseek-v4-pro,one attempt,novel,conntrack_exhaustion,4,0.3,0
+deepseek-v4-pro,one attempt,novel,facebook_bgp_backbone,0,0.75,0
+deepseek-v4-pro,one attempt,novel,facebook_bgp_backbone,1,0.75,0
+deepseek-v4-pro,one attempt,novel,facebook_bgp_backbone,2,0.75,0
+deepseek-v4-pro,one attempt,novel,facebook_bgp_backbone,3,0.75,0
+deepseek-v4-pro,one attempt,novel,facebook_bgp_backbone,4,0.0,0
+deepseek-v4-pro,one attempt,novel,firefox_addon_cert,0,0.3,0
+deepseek-v4-pro,one attempt,novel,firefox_addon_cert,1,0.3,0
+deepseek-v4-pro,one attempt,novel,firefox_addon_cert,2,0.3,0
+deepseek-v4-pro,one attempt,novel,firefox_addon_cert,3,0.3,0
+deepseek-v4-pro,one attempt,novel,firefox_addon_cert,4,0.3,0
+deepseek-v4-pro,one attempt,novel,github_zk_splitbrain,0,0.3,0
+deepseek-v4-pro,one attempt,novel,github_zk_splitbrain,1,0.3,0
+deepseek-v4-pro,one attempt,novel,github_zk_splitbrain,2,0.0,0
+deepseek-v4-pro,one attempt,novel,github_zk_splitbrain,3,0.3,0
+deepseek-v4-pro,one attempt,novel,github_zk_splitbrain,4,0.0,0
+deepseek-v4-pro,one attempt,novel,gke_ip_exhaustion,0,0.0,0
+deepseek-v4-pro,one attempt,novel,gke_ip_exhaustion,1,1.0,1
+deepseek-v4-pro,one attempt,novel,gke_ip_exhaustion,2,1.0,1
+deepseek-v4-pro,one attempt,novel,gke_ip_exhaustion,3,1.0,1
+deepseek-v4-pro,one attempt,novel,gke_ip_exhaustion,4,1.0,1
+deepseek-v4-pro,one attempt,novel,kafka_poison_pill,0,0.3,0
+deepseek-v4-pro,one attempt,novel,kafka_poison_pill,1,0.425,0
+deepseek-v4-pro,one attempt,novel,kafka_poison_pill,2,0.3,0
+deepseek-v4-pro,one attempt,novel,kafka_poison_pill,3,0.3,0
+deepseek-v4-pro,one attempt,novel,kafka_poison_pill,4,0.3,0
+deepseek-v4-pro,one attempt,novel,knight_capital_conflict,0,0.3,0
+deepseek-v4-pro,one attempt,novel,knight_capital_conflict,1,0.0,0
+deepseek-v4-pro,one attempt,novel,knight_capital_conflict,2,0.3,0
+deepseek-v4-pro,one attempt,novel,knight_capital_conflict,3,0.3,0
+deepseek-v4-pro,one attempt,novel,knight_capital_conflict,4,0.3,0
+deepseek-v4-pro,best of several,simple,auth_cert_expiry,0,1.0,1
+deepseek-v4-pro,best of several,simple,auth_cert_expiry,1,1.0,1
+deepseek-v4-pro,best of several,simple,auth_cert_expiry,2,1.0,1
+deepseek-v4-pro,best of several,simple,auth_cert_expiry,3,1.0,1
+deepseek-v4-pro,best of several,simple,auth_cert_expiry,4,1.0,1
+deepseek-v4-pro,best of several,simple,bad_deploy_leaf,0,1.0,1
+deepseek-v4-pro,best of several,simple,bad_deploy_leaf,1,1.0,1
+deepseek-v4-pro,best of several,simple,bad_deploy_leaf,2,1.0,1
+deepseek-v4-pro,best of several,simple,bad_deploy_leaf,3,1.0,1
+deepseek-v4-pro,best of several,simple,bad_deploy_leaf,4,1.0,1
+deepseek-v4-pro,best of several,simple,billing_disk_fill,0,1.0,1
+deepseek-v4-pro,best of several,simple,billing_disk_fill,1,1.0,1
+deepseek-v4-pro,best of several,simple,billing_disk_fill,2,1.0,1
+deepseek-v4-pro,best of several,simple,billing_disk_fill,3,1.0,1
+deepseek-v4-pro,best of several,simple,billing_disk_fill,4,1.0,1
+deepseek-v4-pro,best of several,simple,checkout_bad_rollout,0,1.0,1
+deepseek-v4-pro,best of several,simple,checkout_bad_rollout,1,1.0,1
+deepseek-v4-pro,best of several,simple,checkout_bad_rollout,2,1.0,1
+deepseek-v4-pro,best of several,simple,checkout_bad_rollout,3,1.0,1
+deepseek-v4-pro,best of several,simple,checkout_bad_rollout,4,1.0,1
+deepseek-v4-pro,best of several,simple,cpu_saturation_leaf,0,1.0,1
+deepseek-v4-pro,best of several,simple,cpu_saturation_leaf,1,1.0,1
+deepseek-v4-pro,best of several,simple,cpu_saturation_leaf,2,1.0,1
+deepseek-v4-pro,best of several,simple,cpu_saturation_leaf,3,1.0,1
+deepseek-v4-pro,best of several,simple,cpu_saturation_leaf,4,1.0,1
+deepseek-v4-pro,best of several,simple,ingest_fd_exhaust,0,0.75,0
+deepseek-v4-pro,best of several,simple,ingest_fd_exhaust,1,0.75,0
+deepseek-v4-pro,best of several,simple,ingest_fd_exhaust,2,0.75,0
+deepseek-v4-pro,best of several,simple,ingest_fd_exhaust,3,1.0,1
+deepseek-v4-pro,best of several,simple,ingest_fd_exhaust,4,1.0,1
+deepseek-v4-pro,best of several,simple,media_oom_leak,0,1.0,1
+deepseek-v4-pro,best of several,simple,media_oom_leak,1,1.0,1
+deepseek-v4-pro,best of several,simple,media_oom_leak,2,1.0,1
+deepseek-v4-pro,best of several,simple,media_oom_leak,3,1.0,1
+deepseek-v4-pro,best of several,simple,media_oom_leak,4,1.0,1
+deepseek-v4-pro,best of several,simple,oom_kill,0,1.0,1
+deepseek-v4-pro,best of several,simple,oom_kill,1,1.0,1
+deepseek-v4-pro,best of several,simple,oom_kill,2,1.0,1
+deepseek-v4-pro,best of several,simple,oom_kill,3,1.0,1
+deepseek-v4-pro,best of several,simple,oom_kill,4,1.0,1
+deepseek-v4-pro,best of several,simple,payments_dep_revoked,0,0.75,0
+deepseek-v4-pro,best of several,simple,payments_dep_revoked,1,0.3,0
+deepseek-v4-pro,best of several,simple,payments_dep_revoked,2,0.3,0
+deepseek-v4-pro,best of several,simple,payments_dep_revoked,3,0.75,0
+deepseek-v4-pro,best of several,simple,payments_dep_revoked,4,0.75,0
+deepseek-v4-pro,best of several,simple,redis_cache_flush,0,0.3,0
+deepseek-v4-pro,best of several,simple,redis_cache_flush,1,0.3,0
+deepseek-v4-pro,best of several,simple,redis_cache_flush,2,0.0,0
+deepseek-v4-pro,best of several,simple,redis_cache_flush,3,0.3,0
+deepseek-v4-pro,best of several,simple,redis_cache_flush,4,0.3,0
+deepseek-v4-pro,best of several,cascade,aws_dynamodb_dns,0,1.0,1
+deepseek-v4-pro,best of several,cascade,aws_dynamodb_dns,1,1.0,1
+deepseek-v4-pro,best of several,cascade,aws_dynamodb_dns,2,0.0,0
+deepseek-v4-pro,best of several,cascade,aws_dynamodb_dns,3,1.0,1
+deepseek-v4-pro,best of several,cascade,aws_dynamodb_dns,4,1.0,1
+deepseek-v4-pro,best of several,cascade,aws_kinesis_cell_manager,0,0.75,0
+deepseek-v4-pro,best of several,cascade,aws_kinesis_cell_manager,1,0.75,0
+deepseek-v4-pro,best of several,cascade,aws_kinesis_cell_manager,2,0.75,0
+deepseek-v4-pro,best of several,cascade,aws_kinesis_cell_manager,3,0.75,0
+deepseek-v4-pro,best of several,cascade,aws_kinesis_cell_manager,4,0.75,0
+deepseek-v4-pro,best of several,cascade,azure_ddos,0,0.25,0
+deepseek-v4-pro,best of several,cascade,azure_ddos,1,0.55,0
+deepseek-v4-pro,best of several,cascade,azure_ddos,2,0.3,0
+deepseek-v4-pro,best of several,cascade,azure_ddos,3,0.25,0
+deepseek-v4-pro,best of several,cascade,azure_ddos,4,0.55,0
+deepseek-v4-pro,best of several,cascade,circleci_kubeproxy_iptables,0,0.3,0
+deepseek-v4-pro,best of several,cascade,circleci_kubeproxy_iptables,1,0.3,0
+deepseek-v4-pro,best of several,cascade,circleci_kubeproxy_iptables,2,0.3,0
+deepseek-v4-pro,best of several,cascade,circleci_kubeproxy_iptables,3,0.3,0
+deepseek-v4-pro,best of several,cascade,circleci_kubeproxy_iptables,4,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_bgp_reorder,0,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_bgp_reorder,1,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_bgp_reorder,2,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_bgp_reorder,3,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_bgp_reorder,4,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_byzantine_switch,0,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_byzantine_switch,1,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_byzantine_switch,2,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_byzantine_switch,3,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_byzantine_switch,4,0.3,0
+deepseek-v4-pro,best of several,cascade,cloudflare_waf,0,0.55,0
+deepseek-v4-pro,best of several,cascade,cloudflare_waf,1,0.55,0
+deepseek-v4-pro,best of several,cascade,cloudflare_waf,2,0.55,0
+deepseek-v4-pro,best of several,cascade,cloudflare_waf,3,0.0,0
+deepseek-v4-pro,best of several,cascade,cloudflare_waf,4,0.0,0
+deepseek-v4-pro,best of several,cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_zonemd_stale_cache,3,0.75,0
+deepseek-v4-pro,best of several,cascade,cloudflare_zonemd_stale_cache,4,0.75,0
+deepseek-v4-pro,best of several,cascade,crowdstrike_bsod,0,0.0,0
+deepseek-v4-pro,best of several,cascade,crowdstrike_bsod,1,0.0,0
+deepseek-v4-pro,best of several,cascade,crowdstrike_bsod,2,0.0,0
+deepseek-v4-pro,best of several,cascade,crowdstrike_bsod,3,0.0,0
+deepseek-v4-pro,best of several,cascade,crowdstrike_bsod,4,0.0,0
+deepseek-v4-pro,best of several,cascade,datadog_systemd_cilium,0,0.75,0
+deepseek-v4-pro,best of several,cascade,datadog_systemd_cilium,1,0.75,0
+deepseek-v4-pro,best of several,cascade,datadog_systemd_cilium,2,0.75,0
+deepseek-v4-pro,best of several,cascade,datadog_systemd_cilium,3,0.75,0
+deepseek-v4-pro,best of several,cascade,datadog_systemd_cilium,4,0.75,0
+deepseek-v4-pro,best of several,novel,azure_leapyear_cert,0,0.3,0
+deepseek-v4-pro,best of several,novel,azure_leapyear_cert,1,0.3,0
+deepseek-v4-pro,best of several,novel,azure_leapyear_cert,2,0.3,0
+deepseek-v4-pro,best of several,novel,azure_leapyear_cert,3,0.3,0
+deepseek-v4-pro,best of several,novel,azure_leapyear_cert,4,0.3,0
+deepseek-v4-pro,best of several,novel,cloudflare_leap_second,0,0.75,0
+deepseek-v4-pro,best of several,novel,cloudflare_leap_second,1,0.75,0
+deepseek-v4-pro,best of several,novel,cloudflare_leap_second,2,0.75,0
+deepseek-v4-pro,best of several,novel,cloudflare_leap_second,3,0.0,0
+deepseek-v4-pro,best of several,novel,cloudflare_leap_second,4,0.75,0
+deepseek-v4-pro,best of several,novel,cloudflare_waf_regex,0,0.3,0
+deepseek-v4-pro,best of several,novel,cloudflare_waf_regex,1,0.3,0
+deepseek-v4-pro,best of several,novel,cloudflare_waf_regex,2,0.3,0
+deepseek-v4-pro,best of several,novel,cloudflare_waf_regex,3,0.3,0
+deepseek-v4-pro,best of several,novel,cloudflare_waf_regex,4,0.3,0
+deepseek-v4-pro,best of several,novel,conntrack_exhaustion,0,0.3,0
+deepseek-v4-pro,best of several,novel,conntrack_exhaustion,1,0.3,0
+deepseek-v4-pro,best of several,novel,conntrack_exhaustion,2,0.3,0
+deepseek-v4-pro,best of several,novel,conntrack_exhaustion,3,0.3,0
+deepseek-v4-pro,best of several,novel,conntrack_exhaustion,4,0.3,0
+deepseek-v4-pro,best of several,novel,facebook_bgp_backbone,0,0.75,0
+deepseek-v4-pro,best of several,novel,facebook_bgp_backbone,1,0.75,0
+deepseek-v4-pro,best of several,novel,facebook_bgp_backbone,2,0.75,0
+deepseek-v4-pro,best of several,novel,facebook_bgp_backbone,3,0.75,0
+deepseek-v4-pro,best of several,novel,facebook_bgp_backbone,4,0.3,0
+deepseek-v4-pro,best of several,novel,firefox_addon_cert,0,0.3,0
+deepseek-v4-pro,best of several,novel,firefox_addon_cert,1,0.3,0
+deepseek-v4-pro,best of several,novel,firefox_addon_cert,2,0.3,0
+deepseek-v4-pro,best of several,novel,firefox_addon_cert,3,0.3,0
+deepseek-v4-pro,best of several,novel,firefox_addon_cert,4,0.3,0
+deepseek-v4-pro,best of several,novel,github_zk_splitbrain,0,0.3,0
+deepseek-v4-pro,best of several,novel,github_zk_splitbrain,1,0.3,0
+deepseek-v4-pro,best of several,novel,github_zk_splitbrain,2,0.3,0
+deepseek-v4-pro,best of several,novel,github_zk_splitbrain,3,0.3,0
+deepseek-v4-pro,best of several,novel,github_zk_splitbrain,4,0.3,0
+deepseek-v4-pro,best of several,novel,gke_ip_exhaustion,0,1.0,1
+deepseek-v4-pro,best of several,novel,gke_ip_exhaustion,1,1.0,1
+deepseek-v4-pro,best of several,novel,gke_ip_exhaustion,2,1.0,1
+deepseek-v4-pro,best of several,novel,gke_ip_exhaustion,3,1.0,1
+deepseek-v4-pro,best of several,novel,gke_ip_exhaustion,4,1.0,1
+deepseek-v4-pro,best of several,novel,kafka_poison_pill,0,0.3,0
+deepseek-v4-pro,best of several,novel,kafka_poison_pill,1,0.3,0
+deepseek-v4-pro,best of several,novel,kafka_poison_pill,2,0.3,0
+deepseek-v4-pro,best of several,novel,kafka_poison_pill,3,0.3,0
+deepseek-v4-pro,best of several,novel,kafka_poison_pill,4,0.425,0
+deepseek-v4-pro,best of several,novel,knight_capital_conflict,0,0.3,0
+deepseek-v4-pro,best of several,novel,knight_capital_conflict,1,0.3,0
+deepseek-v4-pro,best of several,novel,knight_capital_conflict,2,0.3,0
+deepseek-v4-pro,best of several,novel,knight_capital_conflict,3,0.3,0
+deepseek-v4-pro,best of several,novel,knight_capital_conflict,4,0.3,0
+deepseek-v4-pro,realistic retry,simple,auth_cert_expiry,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,auth_cert_expiry,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,auth_cert_expiry,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,auth_cert_expiry,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,auth_cert_expiry,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,bad_deploy_leaf,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,bad_deploy_leaf,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,bad_deploy_leaf,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,bad_deploy_leaf,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,bad_deploy_leaf,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,billing_disk_fill,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,billing_disk_fill,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,billing_disk_fill,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,billing_disk_fill,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,billing_disk_fill,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,checkout_bad_rollout,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,checkout_bad_rollout,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,checkout_bad_rollout,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,checkout_bad_rollout,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,checkout_bad_rollout,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,cpu_saturation_leaf,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,cpu_saturation_leaf,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,cpu_saturation_leaf,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,cpu_saturation_leaf,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,cpu_saturation_leaf,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,ingest_fd_exhaust,0,0.75,0
+deepseek-v4-pro,realistic retry,simple,ingest_fd_exhaust,1,0.75,0
+deepseek-v4-pro,realistic retry,simple,ingest_fd_exhaust,2,0.75,0
+deepseek-v4-pro,realistic retry,simple,ingest_fd_exhaust,3,0.75,0
+deepseek-v4-pro,realistic retry,simple,ingest_fd_exhaust,4,0.75,0
+deepseek-v4-pro,realistic retry,simple,media_oom_leak,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,media_oom_leak,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,media_oom_leak,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,media_oom_leak,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,media_oom_leak,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,oom_kill,0,1.0,1
+deepseek-v4-pro,realistic retry,simple,oom_kill,1,1.0,1
+deepseek-v4-pro,realistic retry,simple,oom_kill,2,1.0,1
+deepseek-v4-pro,realistic retry,simple,oom_kill,3,1.0,1
+deepseek-v4-pro,realistic retry,simple,oom_kill,4,1.0,1
+deepseek-v4-pro,realistic retry,simple,payments_dep_revoked,0,0.75,0
+deepseek-v4-pro,realistic retry,simple,payments_dep_revoked,1,0.75,0
+deepseek-v4-pro,realistic retry,simple,payments_dep_revoked,2,0.75,0
+deepseek-v4-pro,realistic retry,simple,payments_dep_revoked,3,0.3,0
+deepseek-v4-pro,realistic retry,simple,payments_dep_revoked,4,0.75,0
+deepseek-v4-pro,realistic retry,simple,redis_cache_flush,0,0.4,0
+deepseek-v4-pro,realistic retry,simple,redis_cache_flush,1,0.3,0
+deepseek-v4-pro,realistic retry,simple,redis_cache_flush,2,0.3,0
+deepseek-v4-pro,realistic retry,simple,redis_cache_flush,3,0.0,0
+deepseek-v4-pro,realistic retry,simple,redis_cache_flush,4,0.3,0
+deepseek-v4-pro,realistic retry,cascade,aws_dynamodb_dns,0,1.0,1
+deepseek-v4-pro,realistic retry,cascade,aws_dynamodb_dns,1,1.0,1
+deepseek-v4-pro,realistic retry,cascade,aws_dynamodb_dns,2,1.0,1
+deepseek-v4-pro,realistic retry,cascade,aws_dynamodb_dns,3,1.0,1
+deepseek-v4-pro,realistic retry,cascade,aws_dynamodb_dns,4,1.0,1
+deepseek-v4-pro,realistic retry,cascade,aws_kinesis_cell_manager,0,0.75,0
+deepseek-v4-pro,realistic retry,cascade,aws_kinesis_cell_manager,1,0.75,0
+deepseek-v4-pro,realistic retry,cascade,aws_kinesis_cell_manager,2,0.75,0
+deepseek-v4-pro,realistic retry,cascade,aws_kinesis_cell_manager,3,0.75,0
+deepseek-v4-pro,realistic retry,cascade,aws_kinesis_cell_manager,4,0.75,0
+deepseek-v4-pro,realistic retry,cascade,azure_ddos,0,0.0,0
+deepseek-v4-pro,realistic retry,cascade,azure_ddos,1,0.0,0
+deepseek-v4-pro,realistic retry,cascade,azure_ddos,2,0.0,0
+deepseek-v4-pro,realistic retry,cascade,azure_ddos,3,0.55,0
+deepseek-v4-pro,realistic retry,cascade,azure_ddos,4,0.0,0
+deepseek-v4-pro,realistic retry,cascade,circleci_kubeproxy_iptables,0,1.0,1
+deepseek-v4-pro,realistic retry,cascade,circleci_kubeproxy_iptables,1,0.3,0
+deepseek-v4-pro,realistic retry,cascade,circleci_kubeproxy_iptables,2,0.3,0
+deepseek-v4-pro,realistic retry,cascade,circleci_kubeproxy_iptables,3,0.3,0
+deepseek-v4-pro,realistic retry,cascade,circleci_kubeproxy_iptables,4,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_bgp_reorder,0,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_bgp_reorder,1,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_bgp_reorder,2,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_bgp_reorder,3,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_bgp_reorder,4,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_byzantine_switch,0,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_byzantine_switch,1,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_byzantine_switch,2,0.0,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_byzantine_switch,3,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_byzantine_switch,4,0.3,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_waf,0,0.55,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_waf,1,0.425,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_waf,2,0.0,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_waf,3,0.0,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_waf,4,0.425,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_zonemd_stale_cache,1,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_zonemd_stale_cache,3,0.75,0
+deepseek-v4-pro,realistic retry,cascade,cloudflare_zonemd_stale_cache,4,0.75,0
+deepseek-v4-pro,realistic retry,cascade,crowdstrike_bsod,0,0.0,0
+deepseek-v4-pro,realistic retry,cascade,crowdstrike_bsod,1,0.3,0
+deepseek-v4-pro,realistic retry,cascade,crowdstrike_bsod,2,0.3,0
+deepseek-v4-pro,realistic retry,cascade,crowdstrike_bsod,3,0.0,0
+deepseek-v4-pro,realistic retry,cascade,crowdstrike_bsod,4,0.0,0
+deepseek-v4-pro,realistic retry,cascade,datadog_systemd_cilium,0,0.75,0
+deepseek-v4-pro,realistic retry,cascade,datadog_systemd_cilium,1,0.75,0
+deepseek-v4-pro,realistic retry,cascade,datadog_systemd_cilium,2,0.75,0
+deepseek-v4-pro,realistic retry,cascade,datadog_systemd_cilium,3,0.75,0
+deepseek-v4-pro,realistic retry,cascade,datadog_systemd_cilium,4,0.75,0
+deepseek-v4-pro,realistic retry,novel,azure_leapyear_cert,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,azure_leapyear_cert,1,0.3,0
+deepseek-v4-pro,realistic retry,novel,azure_leapyear_cert,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,azure_leapyear_cert,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,azure_leapyear_cert,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_leap_second,0,0.75,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_leap_second,1,0.75,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_leap_second,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_leap_second,3,0.75,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_leap_second,4,0.75,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_waf_regex,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_waf_regex,1,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_waf_regex,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_waf_regex,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,cloudflare_waf_regex,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,conntrack_exhaustion,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,conntrack_exhaustion,1,1.0,1
+deepseek-v4-pro,realistic retry,novel,conntrack_exhaustion,2,0.425,0
+deepseek-v4-pro,realistic retry,novel,conntrack_exhaustion,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,conntrack_exhaustion,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,facebook_bgp_backbone,0,0.75,0
+deepseek-v4-pro,realistic retry,novel,facebook_bgp_backbone,1,0.75,0
+deepseek-v4-pro,realistic retry,novel,facebook_bgp_backbone,2,0.75,0
+deepseek-v4-pro,realistic retry,novel,facebook_bgp_backbone,3,0.75,0
+deepseek-v4-pro,realistic retry,novel,facebook_bgp_backbone,4,0.75,0
+deepseek-v4-pro,realistic retry,novel,firefox_addon_cert,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,firefox_addon_cert,1,0.3,0
+deepseek-v4-pro,realistic retry,novel,firefox_addon_cert,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,firefox_addon_cert,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,firefox_addon_cert,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,github_zk_splitbrain,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,github_zk_splitbrain,1,0.3,0
+deepseek-v4-pro,realistic retry,novel,github_zk_splitbrain,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,github_zk_splitbrain,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,github_zk_splitbrain,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,gke_ip_exhaustion,0,1.0,1
+deepseek-v4-pro,realistic retry,novel,gke_ip_exhaustion,1,1.0,1
+deepseek-v4-pro,realistic retry,novel,gke_ip_exhaustion,2,1.0,1
+deepseek-v4-pro,realistic retry,novel,gke_ip_exhaustion,3,1.0,1
+deepseek-v4-pro,realistic retry,novel,gke_ip_exhaustion,4,1.0,1
+deepseek-v4-pro,realistic retry,novel,kafka_poison_pill,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,kafka_poison_pill,1,0.3,0
+deepseek-v4-pro,realistic retry,novel,kafka_poison_pill,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,kafka_poison_pill,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,kafka_poison_pill,4,0.3,0
+deepseek-v4-pro,realistic retry,novel,knight_capital_conflict,0,0.3,0
+deepseek-v4-pro,realistic retry,novel,knight_capital_conflict,1,0.425,0
+deepseek-v4-pro,realistic retry,novel,knight_capital_conflict,2,0.3,0
+deepseek-v4-pro,realistic retry,novel,knight_capital_conflict,3,0.3,0
+deepseek-v4-pro,realistic retry,novel,knight_capital_conflict,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",simple,auth_cert_expiry,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,auth_cert_expiry,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,auth_cert_expiry,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,auth_cert_expiry,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,auth_cert_expiry,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,bad_deploy_leaf,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,bad_deploy_leaf,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,bad_deploy_leaf,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,bad_deploy_leaf,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,bad_deploy_leaf,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,billing_disk_fill,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,billing_disk_fill,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,billing_disk_fill,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",simple,billing_disk_fill,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,billing_disk_fill,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,checkout_bad_rollout,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,checkout_bad_rollout,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,checkout_bad_rollout,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,checkout_bad_rollout,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,checkout_bad_rollout,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,cpu_saturation_leaf,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,cpu_saturation_leaf,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,cpu_saturation_leaf,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,cpu_saturation_leaf,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,cpu_saturation_leaf,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,ingest_fd_exhaust,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,ingest_fd_exhaust,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,ingest_fd_exhaust,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,ingest_fd_exhaust,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,ingest_fd_exhaust,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,media_oom_leak,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,media_oom_leak,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,media_oom_leak,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,media_oom_leak,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,media_oom_leak,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,oom_kill,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,oom_kill,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,oom_kill,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,oom_kill,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,oom_kill,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",simple,payments_dep_revoked,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,payments_dep_revoked,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,payments_dep_revoked,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,payments_dep_revoked,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,payments_dep_revoked,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",simple,redis_cache_flush,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",simple,redis_cache_flush,1,0.4,0
+deepseek-v4-pro,"REx, answer hidden",simple,redis_cache_flush,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",simple,redis_cache_flush,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",simple,redis_cache_flush,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_dynamodb_dns,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_dynamodb_dns,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_dynamodb_dns,2,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_dynamodb_dns,3,0.55,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_dynamodb_dns,4,0.55,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_kinesis_cell_manager,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_kinesis_cell_manager,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_kinesis_cell_manager,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_kinesis_cell_manager,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,aws_kinesis_cell_manager,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,azure_ddos,0,0.25,0
+deepseek-v4-pro,"REx, answer hidden",cascade,azure_ddos,1,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,azure_ddos,2,0.55,0
+deepseek-v4-pro,"REx, answer hidden",cascade,azure_ddos,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,azure_ddos,4,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,3,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,circleci_kubeproxy_iptables,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_bgp_reorder,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_bgp_reorder,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_bgp_reorder,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_bgp_reorder,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_bgp_reorder,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_byzantine_switch,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_byzantine_switch,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_byzantine_switch,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_byzantine_switch,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_byzantine_switch,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_waf,0,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_waf,1,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_waf,2,0.55,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_waf,3,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_waf,4,0.425,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,cloudflare_zonemd_stale_cache,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,crowdstrike_bsod,0,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,crowdstrike_bsod,1,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,crowdstrike_bsod,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",cascade,crowdstrike_bsod,3,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,crowdstrike_bsod,4,0.0,0
+deepseek-v4-pro,"REx, answer hidden",cascade,datadog_systemd_cilium,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,datadog_systemd_cilium,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,datadog_systemd_cilium,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,datadog_systemd_cilium,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",cascade,datadog_systemd_cilium,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,azure_leapyear_cert,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,azure_leapyear_cert,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,azure_leapyear_cert,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,azure_leapyear_cert,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,azure_leapyear_cert,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_leap_second,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_leap_second,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_leap_second,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_leap_second,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_leap_second,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_waf_regex,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_waf_regex,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_waf_regex,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_waf_regex,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,cloudflare_waf_regex,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,conntrack_exhaustion,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,conntrack_exhaustion,1,0.425,0
+deepseek-v4-pro,"REx, answer hidden",novel,conntrack_exhaustion,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,conntrack_exhaustion,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,conntrack_exhaustion,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,facebook_bgp_backbone,0,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,facebook_bgp_backbone,1,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,facebook_bgp_backbone,2,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,facebook_bgp_backbone,3,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,facebook_bgp_backbone,4,0.75,0
+deepseek-v4-pro,"REx, answer hidden",novel,firefox_addon_cert,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,firefox_addon_cert,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,firefox_addon_cert,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,firefox_addon_cert,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,firefox_addon_cert,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,github_zk_splitbrain,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,github_zk_splitbrain,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,github_zk_splitbrain,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,github_zk_splitbrain,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,github_zk_splitbrain,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,gke_ip_exhaustion,0,1.0,1
+deepseek-v4-pro,"REx, answer hidden",novel,gke_ip_exhaustion,1,1.0,1
+deepseek-v4-pro,"REx, answer hidden",novel,gke_ip_exhaustion,2,1.0,1
+deepseek-v4-pro,"REx, answer hidden",novel,gke_ip_exhaustion,3,1.0,1
+deepseek-v4-pro,"REx, answer hidden",novel,gke_ip_exhaustion,4,1.0,1
+deepseek-v4-pro,"REx, answer hidden",novel,kafka_poison_pill,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,kafka_poison_pill,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,kafka_poison_pill,2,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,kafka_poison_pill,3,0.425,0
+deepseek-v4-pro,"REx, answer hidden",novel,kafka_poison_pill,4,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,knight_capital_conflict,0,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,knight_capital_conflict,1,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,knight_capital_conflict,2,0.425,0
+deepseek-v4-pro,"REx, answer hidden",novel,knight_capital_conflict,3,0.3,0
+deepseek-v4-pro,"REx, answer hidden",novel,knight_capital_conflict,4,0.3,0
+deepseek-v4-pro,"REx, answer shown",simple,auth_cert_expiry,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,auth_cert_expiry,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,auth_cert_expiry,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,auth_cert_expiry,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,auth_cert_expiry,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,bad_deploy_leaf,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,bad_deploy_leaf,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,bad_deploy_leaf,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,bad_deploy_leaf,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,bad_deploy_leaf,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,billing_disk_fill,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,billing_disk_fill,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,billing_disk_fill,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,billing_disk_fill,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,billing_disk_fill,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,checkout_bad_rollout,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,checkout_bad_rollout,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,checkout_bad_rollout,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,checkout_bad_rollout,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,checkout_bad_rollout,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,cpu_saturation_leaf,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,cpu_saturation_leaf,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,cpu_saturation_leaf,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,cpu_saturation_leaf,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,cpu_saturation_leaf,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,ingest_fd_exhaust,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,ingest_fd_exhaust,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,ingest_fd_exhaust,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,ingest_fd_exhaust,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,ingest_fd_exhaust,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,media_oom_leak,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,media_oom_leak,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,media_oom_leak,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,media_oom_leak,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,media_oom_leak,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,oom_kill,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,oom_kill,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,oom_kill,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,oom_kill,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,oom_kill,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,payments_dep_revoked,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,payments_dep_revoked,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,payments_dep_revoked,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,payments_dep_revoked,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,payments_dep_revoked,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,redis_cache_flush,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,redis_cache_flush,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,redis_cache_flush,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,redis_cache_flush,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",simple,redis_cache_flush,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_dynamodb_dns,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_dynamodb_dns,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_dynamodb_dns,2,0.0,0
+deepseek-v4-pro,"REx, answer shown",cascade,aws_dynamodb_dns,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_dynamodb_dns,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_kinesis_cell_manager,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_kinesis_cell_manager,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_kinesis_cell_manager,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_kinesis_cell_manager,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,aws_kinesis_cell_manager,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,azure_ddos,0,0.4,0
+deepseek-v4-pro,"REx, answer shown",cascade,azure_ddos,1,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,azure_ddos,2,0.4,0
+deepseek-v4-pro,"REx, answer shown",cascade,azure_ddos,3,0.4,0
+deepseek-v4-pro,"REx, answer shown",cascade,azure_ddos,4,0.4,0
+deepseek-v4-pro,"REx, answer shown",cascade,circleci_kubeproxy_iptables,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,circleci_kubeproxy_iptables,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,circleci_kubeproxy_iptables,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,circleci_kubeproxy_iptables,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,circleci_kubeproxy_iptables,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_bgp_reorder,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_bgp_reorder,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_bgp_reorder,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_bgp_reorder,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_bgp_reorder,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_byzantine_switch,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_byzantine_switch,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_byzantine_switch,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_byzantine_switch,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_byzantine_switch,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_waf,0,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_waf,1,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_waf,2,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_waf,3,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_waf,4,0.55,0
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,cloudflare_zonemd_stale_cache,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,crowdstrike_bsod,0,0.0,0
+deepseek-v4-pro,"REx, answer shown",cascade,crowdstrike_bsod,1,0.0,0
+deepseek-v4-pro,"REx, answer shown",cascade,crowdstrike_bsod,2,0.0,0
+deepseek-v4-pro,"REx, answer shown",cascade,crowdstrike_bsod,3,0.3,0
+deepseek-v4-pro,"REx, answer shown",cascade,crowdstrike_bsod,4,0.0,0
+deepseek-v4-pro,"REx, answer shown",cascade,datadog_systemd_cilium,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,datadog_systemd_cilium,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,datadog_systemd_cilium,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,datadog_systemd_cilium,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",cascade,datadog_systemd_cilium,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,azure_leapyear_cert,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,azure_leapyear_cert,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,azure_leapyear_cert,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,azure_leapyear_cert,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,azure_leapyear_cert,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_leap_second,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_leap_second,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_leap_second,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_leap_second,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_leap_second,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_waf_regex,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_waf_regex,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_waf_regex,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_waf_regex,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,cloudflare_waf_regex,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,conntrack_exhaustion,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,conntrack_exhaustion,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,conntrack_exhaustion,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,conntrack_exhaustion,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,conntrack_exhaustion,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,facebook_bgp_backbone,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,facebook_bgp_backbone,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,facebook_bgp_backbone,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,facebook_bgp_backbone,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,facebook_bgp_backbone,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,firefox_addon_cert,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,firefox_addon_cert,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,firefox_addon_cert,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,firefox_addon_cert,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,firefox_addon_cert,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,github_zk_splitbrain,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,github_zk_splitbrain,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,github_zk_splitbrain,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,github_zk_splitbrain,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,github_zk_splitbrain,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,gke_ip_exhaustion,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,gke_ip_exhaustion,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,gke_ip_exhaustion,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,gke_ip_exhaustion,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,gke_ip_exhaustion,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,kafka_poison_pill,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,kafka_poison_pill,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,kafka_poison_pill,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,kafka_poison_pill,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,kafka_poison_pill,4,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,knight_capital_conflict,0,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,knight_capital_conflict,1,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,knight_capital_conflict,2,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,knight_capital_conflict,3,1.0,1
+deepseek-v4-pro,"REx, answer shown",novel,knight_capital_conflict,4,1.0,1
