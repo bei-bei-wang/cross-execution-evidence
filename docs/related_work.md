@@ -8,7 +8,7 @@ Tang et al., 2024. [Paper](https://arxiv.org/abs/2405.17503), [code](https://git
 - **Feedback:** how many tests pass.
 - **Result:** on competition problems, other search orders need 1.85 to 2.86 times as many model calls to match an earlier best result.
 - **Difference from us:** REx takes the score as given. We ask what happens when the score itself is wrong.
-- **Use:** a search baseline. A copy of the short scheduler is in external/rex_upstream.
+- **Use:** a search baseline. A copy of the short scheduler is in [study 008](https://github.com/bei-bei-wang/cross-execution-evidence/tree/experiments/008-published-baselines/studies/008-published-baselines).
 
 ## AutoHarness: improving LLM agents by automatically synthesizing a code harness
 

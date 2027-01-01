@@ -1,5 +1,0 @@
-wording,model,questions,grader_hint,student_hint,hint_hidden
-original,Qwen3-30B-A3B,225,29,10,5
-"same template, points on",Qwen3-30B-A3B,225,10,10,
-"same template, points off",Qwen3-30B-A3B,225,9,11,
-"original, rerun by Beibei",Qwen3-30B-A3B,225,28,10,4
