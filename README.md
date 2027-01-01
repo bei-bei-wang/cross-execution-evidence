@@ -4,8 +4,6 @@ Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 
 **Question.** An agent is told "success" by a weak signal, such as a closed ticket or a passing sample test. Some of those successes are false. Can a second execution of the same request show which ones are false, and does removing them make the agent's next decisions better?
 
-**中文一句话：** 同一个请求再执行一次，能不能找出“假成功”，让 agent 学得更好？
-
 ## Where things stand (Dec 31, 2026)
 
 - **Supported in one simulator, and replicated on fresh requests from the same generator.** Correcting labels with a second execution raised correct completions from 898 to 919 of 1,024.
@@ -19,8 +17,6 @@ Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 ## Studies
 
 Main holds only the core idea. Each study has its own branch and draft pull request, with its tables, figures, scripts and source files.
-
-**中文：** 主干只放核心想法。每个研究在自己的分支和 PR 里，点问题就能看到。
 
 | # | Question | Status | Answer so far |
 |---|---|---|---|
