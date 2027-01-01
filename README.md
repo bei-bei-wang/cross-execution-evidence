@@ -39,4 +39,4 @@ Main holds only the core idea. Each study has its own branch and draft pull requ
 2. [docs/plan.md](docs/plan.md): dates, open experiments and decisions
 3. [docs/how_we_work.md](docs/how_we_work.md): what goes in main, a branch or an issue
 
-Look these up when you need them: [related work](docs/related_work.md), [citations](docs/references.bib), [Relay sources](docs/relay_sources.md), [key numbers as CSV](results/key_results.csv).
+Look these up when you need them: [related work](docs/related_work.md), [125 references](docs/references.md) with [BibTeX](docs/references.bib), [Relay sources](docs/relay_sources.md), [key numbers as CSV](results/key_results.csv).
