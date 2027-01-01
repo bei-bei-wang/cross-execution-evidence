@@ -1,8 +1,10 @@
-# Cross-execution evidence for imperfect feedback
+# Correcting false successes with cross-rollout evidence
 
 Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 
 **Question.** An agent is told "success" by a weak signal, such as a closed ticket or a passing sample test. Some of those successes are false. Can a second execution of the same request show which ones are false, and does removing them make the agent's next decisions better?
+
+**Terms.** A rollout is one complete run of the agent on a request. We also call it an execution. Model weights stay frozen. Only the decision policy outside the model learns.
 
 ## Where things stand (Dec 31, 2026)
 
