@@ -1,3 +1,0 @@
-run,steps,reward_change,slope_per_step,verdict
-original v2 run,15,0.0371,0.00174,"flat, within noise"
-later rerun,9,0.026,0.0012,"flat, within noise"
