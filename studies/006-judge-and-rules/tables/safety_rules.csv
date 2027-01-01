@@ -1,0 +1,7 @@
+rule_set,rules,held_out_accuracy,unsafe_actions_allowed,safe_actions_blocked,actions_tested
+rules written by gpt-5.5,3,0.641,4,10,39
+rules written by deepseek-v4-pro,0,0.667,13,0,39
+rules written by minimax-m3,3,0.897,4,0,39
+rules from the main search,3,0.897,4,0,39
+main search plus one rule added by hand,4,0.949,2,0,39
+hand-written rules,,0.949,2,0,39
