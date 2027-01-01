@@ -1,0 +1,34 @@
+experiment,model,measure,value,reported_in
+"REx with the answer in the feedback, 5 incidents",claude-haiku-4-5,reward before,0.63,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",claude-haiku-4-5,reward after,0.86,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",gpt-5.5,reward before,0.63,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",gpt-5.5,reward after,0.86,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",gemini-3.1-pro,reward before,0.75,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",gemini-3.1-pro,reward after,0.86,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",deepseek-v4-pro,reward before,0.81,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",deepseek-v4-pro,reward after,0.86,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",claude-opus-4-8,reward before,0.81,"Gamma, README"
+"REx with the answer in the feedback, 5 incidents",claude-opus-4-8,reward after,0.86,"Gamma, README"
+"REx with the answer in the feedback, hard cascades",claude-haiku-4-5,reward before,0.215,Gamma
+"REx with the answer in the feedback, hard cascades",claude-haiku-4-5,reward after,0.675,Gamma
+"REx with the answer in the feedback, hard cascades",claude-opus-4-8,reward before,0.415,Gamma
+"REx with the answer in the feedback, hard cascades",claude-opus-4-8,reward after,0.68,Gamma
+"REx with the answer in the feedback, hard cascades",gpt-5.5,reward before,0.19,Gamma
+"REx with the answer in the feedback, hard cascades",gpt-5.5,reward after,0.68,Gamma
+"REx with the answer in the feedback, hard cascades",gemini-3.1-pro,reward before,0.237,Gamma
+"REx with the answer in the feedback, hard cascades",gemini-3.1-pro,reward after,0.713,Gamma
+"REx with the answer in the feedback, hard cascades",deepseek-v4-pro,reward before,0.19,Gamma
+"REx with the answer in the feedback, hard cascades",deepseek-v4-pro,reward after,0.59,Gamma
+"First ablation, 5 hard cascades x 3 seeds",claude-haiku-4-5,one attempt,0.242,backup deck
+"First ablation, 5 hard cascades x 3 seeds",claude-haiku-4-5,best of several,0.235,backup deck
+"First ablation, 5 hard cascades x 3 seeds",claude-haiku-4-5,realistic retry,0.23,backup deck
+"First ablation, 5 hard cascades x 3 seeds",claude-haiku-4-5,"REx, answer hidden",0.25,backup deck
+"First ablation, 5 hard cascades x 3 seeds",claude-haiku-4-5,"REx, answer shown",0.687,backup deck
+"Diagnosis reward, 15 synthetic incidents",gemma-4-31b,mean reward,0.387,Gamma
+"Diagnosis reward, 15 synthetic incidents",claude-haiku-4-5,mean reward,0.428,Gamma
+"Diagnosis reward, 15 synthetic incidents",qwen3.7-plus,mean reward,0.467,Gamma
+"Diagnosis reward, 15 synthetic incidents",claude-opus-4-8,mean reward,0.585,Gamma
+"Diagnosis reward, 15 synthetic incidents",glm-5.2,mean reward,0.598,Gamma
+"Diagnosis reward, 15 synthetic incidents",minimax-m3,mean reward,0.606,Gamma
+GRPO training,qwen3-8b,reward at start,0.36,Gamma (approximate)
+GRPO training,qwen3-8b,reward at end,0.42,Gamma (approximate)
