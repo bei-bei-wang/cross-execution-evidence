@@ -1,0 +1,4 @@
+setting,total,keep_original,clean_labels,ticket_closure,second_execution
+"same simulator, Qwen3-30B agent",1024,841,896,870,887
+tau2-bench retail (public),40,5,3,4,4
+tau2-bench airline (public),20,2,3,3,3
