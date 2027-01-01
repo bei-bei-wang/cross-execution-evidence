@@ -27,7 +27,7 @@ Every useful result is on this page. Each table also has a CSV file.
 
 ![Correct completions by rule](figures/relay_cross_execution.png)
 
-*Relay 015, Qwen3-4B. Circles are learned policies, diamonds are fixed rules. Each learned policy changes 204 of 1,024 decisions. The axis does not start at zero.*
+*Relay 015, Qwen3-4B. Diamonds are fixed rules. Circles are the unchanged agent and the learned policies. Each learned policy changes 204 of 1,024 decisions. The axis does not start at zero.*
 
 | Rule | Kind | Mixed limits: correct | Wrong without checking | Eight calls: correct | Wrong without checking | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -169,7 +169,7 @@ Data: [relay/013_30b_rerun.csv](relay/013_30b_rerun.csv)
 
 Data: [sre/feedback_ablation.csv](sre/feedback_ablation.csv), and all 1,380 episodes in [sre/feedback_ablation_episodes.csv](sre/feedback_ablation_episodes.csv)
 
-**What it means:** the big jump needs feedback that names the true cause. On cascades, search without the answer almost never passes.
+**What it means:** the big jump needs feedback that names the true cause. On cascades, search without the answer passes only 15% (glm) and 2% (deepseek) of the time.
 
 ## 6. A second run alone is a weak check
 
