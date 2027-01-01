@@ -1,0 +1,11 @@
+setting,system,measure,value
+"1-player, 16 games",Gemini-2.5-Flash,mean reward,0.673
+"1-player, 16 games",Gemini-2.5-Pro,mean reward,0.707
+"1-player, 16 games",Gemini-2.5-Flash + harness,mean reward,0.745
+"1-player, 16 games",GPT-5.2,mean reward,0.635
+"1-player, 16 games",GPT-5.2-High,mean reward,0.844
+"1-player, 16 games",harness plays alone,mean reward,0.87
+"2-player, 16 games",Flash + harness vs Pro,win rate %,56.3
+"2-player, 16 games",Pro vs Flash + harness,win rate %,38.2
+"2-player, 16 games",Flash + harness vs Flash,win rate %,64.8
+harness training,Gemini-2.5-Flash,mean search iterations,14.5
