@@ -35,4 +35,4 @@ Compare the learned policy with "always confirm" and "confirm if calls remain", 
 
 ## Later, only if time allows
 
-An SRE incident simulator as a second setting. It is not ready: it cannot yet produce a false success. See [study 007](https://github.com/bei-bei-wang/cross-execution-evidence/tree/experiments/007-sre-simulator/studies/007-sre-simulator) for the gaps and the steps needed.
+An SRE incident simulator as a second setting. It is not ready: it cannot yet produce a false success. See [study 007](https://github.com/bei-bei-wang/cross-rollout/tree/experiments/007-sre-simulator/studies/007-sre-simulator) for the gaps and the steps needed.
