@@ -40,9 +40,3 @@ Main holds only the core idea. Each study has its own branch and draft pull requ
 3. [docs/how_we_work.md](docs/how_we_work.md): what goes in main, a branch or an issue
 
 Look these up when you need them: [related work](docs/related_work.md), [citations](docs/references.bib), [Relay sources](docs/relay_sources.md), [key numbers as CSV](results/key_results.csv).
-
-## Credit
-
-The Relay experiments were designed and run by Jeremy Wang ([JeremyJC67/Relay](https://github.com/JeremyJC67/Relay), private). This repo summarizes selected results and links to the originals. It contains no Relay code or raw data. The SRE material comes from the repos listed in each study's README. If a number here differs from Relay, Relay is right.
-
-Please do not share Relay results outside this repo without Jeremy's agreement.
