@@ -12,4 +12,4 @@ In Relay 015 with eight calls, always confirming reached 980 of 1,024. The corre
 
 Compare the learned policy with "always confirm" and "confirm if calls remain", at several costs per check. This answers the main threat to Claim 1.
 
-Checklist: [issue #3](https://github.com/bei-bei-wang/cross-execution-evidence/issues/3)
+Checklist: [issue #3](https://github.com/bei-bei-wang/cross-rollout/issues/3)
