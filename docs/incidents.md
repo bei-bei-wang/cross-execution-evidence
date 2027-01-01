@@ -178,7 +178,7 @@ From public postmortems, collected by the SRE-Degrees project. Each has a loud s
 - **Correct fix:** keep the new fault-tolerant path; if cutover required, pre-warm caches; add SDK auto-failover from streaming to polling
 - **Postmortem:** [source](https://launchdarkly.com/blog/what-happened-what-we-learned-and-how-were-improving/)
 
-Data: [sre/real_incidents.csv](sre/real_incidents.csv)
+Data: [results/tables/sre/real_incidents.csv](../results/tables/sre/real_incidents.csv)
 
 ## 10 simulator scenarios
 
@@ -195,7 +195,7 @@ Data: [sre/real_incidents.csv](sre/real_incidents.csv)
 | Isolated leaf service bad revision (rollback is correct) | bad_revision | checkout-api | restart_pod; scale_deployment | rollback_deployment | 12 actions, 1 fix it, 0 false successes |
 | Single-node pool: the only worker node is NotReady | node_notready | worker-node-1 | – | drain_node | 24 actions, 2 fix it, 0 false successes |
 
-Data: [sre/simulator_scenarios.csv](sre/simulator_scenarios.csv)
+Data: [results/tables/sre/simulator_scenarios.csv](../results/tables/sre/simulator_scenarios.csv)
 
 A tool can appear as both tempting and correct, because the target and the order matter.
 
@@ -209,4 +209,4 @@ A tool can appear as both tempting and correct, because the target and the order
 | Cascading database failure | An app slows down | The database connection pool is full | Roll back, scale or restart the app |
 | DNS timeout chain | An app times out | Most CoreDNS pods are crashing | Scale, roll back or restart the app |
 
-All 60: [sre/severe_cases.csv](sre/severe_cases.csv)
+All 60: [results/tables/sre/severe_cases.csv](../results/tables/sre/severe_cases.csv)

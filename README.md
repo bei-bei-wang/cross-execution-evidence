@@ -12,17 +12,32 @@ Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 - **Not shown on public tasks.** On τ²-Bench the corrected and uncorrected policies tied.
 - **Main threat.** When waiting is cheap, always asking for confirmation does slightly better (980 vs 975). The paper has to explain when learning is worth it.
 
+## Folders
+
+```
+docs/        what we claim, the plan, and background reading
+results/     the numbers: one summary page, CSV tables and figures
+analysis/    scripts that rebuild the SRE numbers and draw the figures
+external/    files copied from other projects, unchanged
+```
+
+**中文：** `docs/` 看文字，`results/` 看数字，`analysis/` 是脚本，`external/` 是从别处复制来的原始文件。
+
 ## Read in this order
 
-**Start with [results/](results/README.md): every useful result as tables and figures.**
+1. [results/README.md](results/README.md): every useful result as tables and figures. **Start here.**
+2. [docs/evidence.md](docs/evidence.md): each claim, its numbers and its limits
+3. [docs/plan.md](docs/plan.md): dates, open experiments and decisions
 
-1. [docs/evidence.md](docs/evidence.md): each claim, its numbers and its limits
-2. [docs/plan.md](docs/plan.md): dates, open experiments and decisions
-3. [docs/sources.md](docs/sources.md): which Relay studies we use, and which we leave out
-4. [docs/sre.md](docs/sre.md): what the SRE hackathon project adds, and what is broken
-5. [docs/related_work.md](docs/related_work.md): REx and AutoHarness
-6. [data/key_results.csv](data/key_results.csv): the Relay numbers in one table
-7. [external/](external/README.md): copied files, with sources and licenses
+Look these up when you need them:
+
+- [docs/relay_sources.md](docs/relay_sources.md): which Relay studies we use, and which we leave out
+- [docs/sre_setting.md](docs/sre_setting.md): what the SRE hackathon project adds, and what is broken
+- [docs/incidents.md](docs/incidents.md): the outages and test scenarios behind the SRE results
+- [docs/related_work.md](docs/related_work.md): REx and AutoHarness, with citations in [docs/references.bib](docs/references.bib)
+- [results/tables/relay/key_results.csv](results/tables/relay/key_results.csv): the main Relay numbers in one table
+- [analysis/README.md](analysis/README.md): how to run each script
+- [external/README.md](external/README.md): where the copied files come from, and their licenses
 
 ## Credit
 

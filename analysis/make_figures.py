@@ -40,7 +40,7 @@ def cluster_ci(groups, stat, n=5000, seed=0):
 
 
 def fig_relay():
-    rows = {r["rule"]: r for r in read("relay/015_cross_execution.csv")}
+    rows = {r["rule"]: r for r in read("tables/relay/015_cross_execution.csv")}
     order = ["original agent, no change", "ticket closure", "clean labels", "second execution",
              "confirm if more than one call is left", "always confirm"]
     names = ["Agent unchanged", "Learned: ticket closure", "Learned: clean labels",
@@ -68,7 +68,7 @@ def fig_relay():
 
 
 def fig_feedback():
-    rows = read("sre/feedback_ablation_episodes.csv")
+    rows = read("tables/sre/feedback_ablation_episodes.csv")
     conds = ["one attempt", "best of several", "realistic retry", "REx, answer hidden", "REx, answer shown"]
     fig, ax = plt.subplots(figsize=(9, 4.4), layout="constrained")
     for m, mark, off in (("glm-5p2", "o", .14), ("deepseek-v4-pro", "s", -.14)):
@@ -97,7 +97,7 @@ def fig_feedback():
 
 def fig_second_run():
     groups = defaultdict(list)
-    for r in read("sre/diagnosis_runs.csv"):
+    for r in read("tables/sre/diagnosis_runs.csv"):
         groups[r["model"], r["incident_id"]].append(r)
     pairs = defaultdict(list)
     for (_, inc), g in groups.items():

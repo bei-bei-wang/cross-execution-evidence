@@ -35,4 +35,4 @@ Compare the learned policy with "always confirm" and "confirm if calls remain", 
 
 ## Later, only if time allows
 
-An SRE incident simulator as a second setting. It is not ready: it cannot yet produce a false success. See [sre.md](sre.md) for the gaps and the steps needed.
+An SRE incident simulator as a second setting. It is not ready: it cannot yet produce a false success. See [sre_setting.md](sre_setting.md) for the gaps and the steps needed.

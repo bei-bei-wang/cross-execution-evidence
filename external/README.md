@@ -4,11 +4,11 @@ Copied files are unchanged. Licenses sit next to the files.
 
 | Folder | From | Commit | License |
 |---|---|---|---|
-| sre_rollouts | [opensre-incident-trajectories](https://huggingface.co/datasets/quantranger/opensre-incident-trajectories) | b6fa7eb | Apache-2.0 |
-| sre_ablation | [infra-ops-agent](https://github.com/ashishranjan2404/infra-ops-agent/tree/rex-vertical-slice), branch rex-vertical-slice, tasks A1, A2, D13 | 493d849 | MIT |
-| sre_sim | [Wenjix/SRE-Degrees](https://github.com/Wenjix/SRE-Degrees), folder rl-env | 7a5ea52 | MIT |
-| infra_severe | [bei-bei-wang/InfrA](https://github.com/bei-bei-wang/InfrA) | 33505cb | None stated. Beibei's own repo. |
-| rex_upstream | [haotang1995/REx](https://github.com/haotang1995/REx), file acr/scheduler/rex.py | 371e879 | MIT |
+| sre/diagnosis_runs | [opensre-incident-trajectories](https://huggingface.co/datasets/quantranger/opensre-incident-trajectories) | b6fa7eb | Apache-2.0 |
+| sre/feedback_ablation | [infra-ops-agent](https://github.com/ashishranjan2404/infra-ops-agent/tree/rex-vertical-slice), branch rex-vertical-slice, tasks A1, A2, D13 | 493d849 | MIT |
+| sre/simulator | [Wenjix/SRE-Degrees](https://github.com/Wenjix/SRE-Degrees), folder rl-env | 7a5ea52 | MIT |
+| sre/severe_cases | [bei-bei-wang/InfrA](https://github.com/bei-bei-wang/InfrA) | 33505cb | None stated. Beibei's own repo. |
+| rex | [haotang1995/REx](https://github.com/haotang1995/REx), file acr/scheduler/rex.py | 371e879 | MIT |
 
 judge_probe_results.json was named probe_results.json in the original.
 

@@ -6,7 +6,7 @@ Tries every known tool on every node in every scenario. Needs PyYAML.
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1] / "external/sre_sim"
+ROOT = Path(__file__).resolve().parents[1] / "external/sre/simulator"
 sys.path.insert(0, str(ROOT))
 from sim.engine import REMEDIATION, World, _slo_ok, apply_action, is_resolved  # noqa: E402
 from sim.spec import Action, load_spec  # noqa: E402

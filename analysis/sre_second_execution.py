@@ -8,7 +8,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parents[1] / "external/sre_rollouts/hud_trajectories.jsonl"
+PATH = Path(__file__).resolve().parents[1] / "external/sre/diagnosis_runs/hud_trajectories.jsonl"
 CATEGORIES = ["resource_exhaustion", "bad_deploy", "dependency_failure", "network_fault",
               "config_error", "data_quality", "saturation", "node_failure", "healthy", "unknown"]
 

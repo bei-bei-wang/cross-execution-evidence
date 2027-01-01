@@ -6,7 +6,7 @@ import json
 from math import sqrt
 from pathlib import Path
 
-D = Path(__file__).resolve().parents[1] / "external/sre_ablation"
+D = Path(__file__).resolve().parents[1] / "external/sre/feedback_ablation"
 for name in ("full_pass_at_k_glm-5p2.json", "ablation_pass_at_k_deepseek-v4-pro.json"):
     data = json.loads((D / name).read_text())
     print(f"\n{data['model']}: {data['n_jobs']} episodes, pass means reward >= {data['threshold']}")

@@ -6,7 +6,7 @@ The source project is a hackathon project by Wenjie, Ashish and Beibei (June 202
 
 ## 1. Retrying without good feedback helps only a little
 
-Source: saved summaries in external/sre_ablation. The table is rebuilt by analysis/sre_feedback_table.py.
+Source: saved summaries in external/sre/feedback_ablation. The table is rebuilt by analysis/sre_feedback_table.py.
 
 Share of episodes that pass, with a reward of at least 0.8:
 
@@ -54,7 +54,7 @@ If we flag a run whenever its partner disagrees:
 
 1. **Answer text in the evidence** for 18 of 19 real incidents.
 2. **The fix score is broken or too strict.** All 197 runs got 0 for it, so the published rewards mostly measure diagnosis.
-3. **The simulator cannot produce a false success.** We tried every known fix tool on every node. In 7 scenarios the metrics never recovered while the root cause was still active. The other 3 cannot be scored because a metric is missing. See analysis/sre_sim_check.txt.
+3. **The simulator cannot produce a false success.** We tried every known fix tool on every node. In 7 scenarios the metrics never recovered while the root cause was still active. The other 3 cannot be scored because a metric is missing. See analysis/logs/sre_sim_check.txt.
 4. **Scores differ between sources.** For example, Opus 4.8 is 0.499 in the backup deck, 0.585 on the synthetic incidents and 0.561 on the full dataset. Use the dataset, not the slides.
 5. **Training results conflict.** Gamma reports a small GRPO gain (about 0.36 to 0.42). The backup deck and the later write-up call training flat. We should not claim a gain.
 
@@ -65,4 +65,4 @@ If we flag a run whenever its partner disagrees:
 3. Let the second execution collect a new observation, such as checking again later.
 4. Compare the same training signals as Relay 015, including an always-check rule.
 
-The 60 cases in external/infra_severe may help with step 1. Each one lists the alerting service, the true cause and several tempting wrong fixes. They are scripted examples, not model runs.
+The 60 cases in external/sre/severe_cases may help with step 1. Each one lists the alerting service, the true cause and several tempting wrong fixes. They are scripted examples, not model runs.

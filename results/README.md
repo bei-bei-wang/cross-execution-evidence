@@ -41,7 +41,7 @@ Every useful result is on this page. Each table also has a CSV file.
 | always confirm | fixed rule | 663 | – | 980 | – | 1024 |
 | confirm if more than one call is left | fixed rule | 918 | – | – | – | 1024 |
 
-Data: [relay/015_cross_execution.csv](relay/015_cross_execution.csv)
+Data: [tables/relay/015_cross_execution.csv](tables/relay/015_cross_execution.csv)
 
 Difference between "second execution" and "ticket closure", in percentage points:
 
@@ -52,7 +52,7 @@ Difference between "second execution" and "ticket closure", in percentage points
 | eight calls | correct | 5.76 | 4.39 | 7.32 |
 | eight calls | wrong without checking | -6.35 | -7.91 | -4.98 |
 
-Data: [relay/015_paired_differences.csv](relay/015_paired_differences.csv)
+Data: [tables/relay/015_paired_differences.csv](tables/relay/015_paired_differences.csv)
 
 **Watch out:** with eight calls, always confirming gets 980 and beats the learned policy.
 
@@ -73,7 +73,7 @@ Data: [relay/015_paired_differences.csv](relay/015_paired_differences.csv)
 | verified delivery minus shuffled blocked | Qwen3-4B | 843 | 69 | 25 | 1024 |
 | verified delivery minus shuffled blocked | Qwen3-30B-A3B | 917 | 53 | 21 | 1024 |
 
-Data: [relay/017_training_signals.csv](relay/017_training_signals.csv)
+Data: [tables/relay/017_training_signals.csv](tables/relay/017_training_signals.csv)
 
 **Against fixed rules (Relay 017)**
 
@@ -94,7 +94,7 @@ Data: [relay/017_training_signals.csv](relay/017_training_signals.csv)
 | learned: fewest blocks with quality limit | Qwen3-4B | 847 | 62 | 0 | 1024 |
 | learned: fewest blocks with quality limit | Qwen3-30B-A3B | 924 | 43 | 0 | 1024 |
 
-Data: [relay/017_policies.csv](relay/017_policies.csv)
+Data: [tables/relay/017_policies.csv](tables/relay/017_policies.csv)
 
 **One log or two (Relay 014, tested on the 015 panel).** With unreliable feedback, checking one log does not help. Checking a second execution does.
 
@@ -107,7 +107,7 @@ Data: [relay/017_policies.csv](relay/017_policies.csv)
 | 512 pairs | closure, checked within one log | 898.3 |
 | 512 pairs | closure, checked with the second execution | 911.4 |
 
-Data: [relay/014_one_log_or_two.csv](relay/014_one_log_or_two.csv)
+Data: [tables/relay/014_one_log_or_two.csv](tables/relay/014_one_log_or_two.csv)
 
 ## 3. Transfer to other agents and public tasks
 
@@ -119,7 +119,7 @@ Relay 014. The gain carries over to a 30B agent in the same simulator. It does n
 | tau2-bench retail (public) | 40 | 5 | 3 | 4 | 4 |
 | tau2-bench airline (public) | 20 | 2 | 3 | 3 | 3 |
 
-Data: [relay/014_transfer.csv](relay/014_transfer.csv)
+Data: [tables/relay/014_transfer.csv](tables/relay/014_transfer.csv)
 
 ## 4. Wrong hints: wording, not sender
 
@@ -132,7 +132,7 @@ How often the 30B model picked a wrong option that a hint suggested. The gap bet
 | same template, points off | Qwen3-30B-A3B | 225 | 9 | 11 | – |
 | original, rerun by Beibei | Qwen3-30B-A3B | 225 | 28 | 10 | 4 |
 
-Data: [relay/014_wrong_hint_wording.csv](relay/014_wrong_hint_wording.csv)
+Data: [tables/relay/014_wrong_hint_wording.csv](tables/relay/014_wrong_hint_wording.csv)
 
 Beibei's 30B rerun of Relay 013, on 1,136 ARC-Challenge questions. The learned rule does not clearly beat the confidence rule.
 
@@ -144,7 +144,7 @@ Beibei's 30B rerun of Relay 013, on 1,136 ARC-Challenge questions. The learned r
 | one verified verdict (learned) | 1095 | 3 | 1 | 998 |
 | both verified verdicts | 1091 | 3 | 5 | 998 |
 
-Data: [relay/013_30b_rerun.csv](relay/013_30b_rerun.csv)
+Data: [tables/relay/013_30b_rerun.csv](tables/relay/013_30b_rerun.csv)
 
 # SRE incidents
 
@@ -167,7 +167,7 @@ Data: [relay/013_30b_rerun.csv](relay/013_30b_rerun.csv)
 | REx, answer shown | glm-5p2 | 89% | 85% | 100% | 90% |
 | REx, answer shown | deepseek-v4-pro | 100% | 68% | 100% | 89% |
 
-Data: [sre/feedback_ablation.csv](sre/feedback_ablation.csv), and all 1,380 episodes in [sre/feedback_ablation_episodes.csv](sre/feedback_ablation_episodes.csv)
+Data: [tables/sre/feedback_ablation.csv](tables/sre/feedback_ablation.csv), and all 1,380 episodes in [tables/sre/feedback_ablation_episodes.csv](tables/sre/feedback_ablation_episodes.csv)
 
 **What it means:** the big jump needs feedback that names the true cause. On cascades, search without the answer passes only 15% (glm) and 2% (deepseek) of the time.
 
@@ -183,7 +183,7 @@ Data: [sre/feedback_ablation.csv](sre/feedback_ablation.csv), and all 1,380 epis
 
 **What it means:** two runs often make the same mistake. The second execution has to bring new evidence.
 
-Data: all 197 runs in [sre/diagnosis_runs.csv](sre/diagnosis_runs.csv)
+Data: all 197 runs in [tables/sre/diagnosis_runs.csv](tables/sre/diagnosis_runs.csv)
 
 ## 7. An automatic judge can be fooled
 
@@ -199,7 +199,7 @@ Crafted answers given to the project's keyword judge:
 | copies the true cause (should be accepted) | 0 | 42 |
 | blank answer | 0 | 42 |
 
-Data: [sre/judge_weaknesses.csv](sre/judge_weaknesses.csv)
+Data: [tables/sre/judge_weaknesses.csv](tables/sre/judge_weaknesses.csv)
 
 ## 8. Learned safety rules
 
@@ -214,7 +214,7 @@ A model writes rules that block unsafe actions. Tested on 39 actions from 3 held
 | main search plus one rule added by hand | 4 | 0.949 | 2 | 0 | 39 |
 | hand-written rules | – | 0.949 | 2 | 0 | 39 |
 
-Data: [sre/safety_rules.csv](sre/safety_rules.csv)
+Data: [tables/sre/safety_rules.csv](tables/sre/safety_rules.csv)
 
 The rule added by hand was written after seeing the held-out misses, so 0.949 is not a fair test result for it.
 
@@ -270,9 +270,9 @@ We found no saved data for most of these numbers.
 | original v2 run | 15 | 0.0371 | 0.00174 | flat, within noise |
 | later rerun | 9 | 0.026 | 0.0012 | flat, within noise |
 
-Data: [sre/training_trend.csv](sre/training_trend.csv)
+Data: [tables/sre/training_trend.csv](tables/sre/training_trend.csv)
 
-Data: [sre/reported_in_slides.csv](sre/reported_in_slides.csv)
+Data: [tables/sre/reported_in_slides.csv](tables/sre/reported_in_slides.csv)
 
 # Published work
 
@@ -287,7 +287,7 @@ Data: [sre/reported_in_slides.csv](sre/reported_in_slides.csv)
 | APPS competition | 1.00 | 2.86 | 1.85 | 2.46 |
 | APPS introductory | 1.00 | 1.46 | 0.48 | 1.51 |
 
-Greedy search beats REx on the introductory problems. Read from the figure in the authors' repo. Data: [papers/rex_2024.csv](papers/rex_2024.csv)
+Greedy search beats REx on the introductory problems. Read from the figure in the authors' repo. Data: [tables/papers/rex_2024.csv](tables/papers/rex_2024.csv)
 
 **AutoHarness (Lou et al., 2026)**
 
@@ -304,8 +304,8 @@ Greedy search beats REx on the introductory problems. Read from the figure in th
 | 2-player, 16 games | Flash + harness vs Flash | win rate % | 64.8 |
 | harness training | Gemini-2.5-Flash | mean search iterations | 14.5 |
 
-Data: [papers/autoharness_2026.csv](papers/autoharness_2026.csv)
+Data: [tables/papers/autoharness_2026.csv](tables/papers/autoharness_2026.csv)
 
 # Case material
 
-- [incidents.md](incidents.md): 19 real outages, 10 simulator scenarios and the three families of severe cases
+- [docs/incidents.md](../docs/incidents.md): 19 real outages, 10 simulator scenarios and the three families of severe cases
