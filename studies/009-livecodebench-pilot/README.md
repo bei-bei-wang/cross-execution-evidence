@@ -15,4 +15,4 @@ Does the idea carry over to coding, where a visible sample test can pass on a wr
 
 Status: script ready, no model results yet.
 
-Checklist: [issue #2](https://github.com/bei-bei-wang/cross-execution-evidence/issues/2)
+Checklist: [issue #2](https://github.com/bei-bei-wang/cross-rollout/issues/2)
