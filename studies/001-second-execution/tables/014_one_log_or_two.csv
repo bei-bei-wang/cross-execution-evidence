@@ -1,0 +1,7 @@
+training_data,feedback,mean_correct_of_1024
+"1,024 single executions or 512 pairs",clean,907.55
+"1,024 single executions","closure, uncorrected",901.6
+"1,024 single executions","closure, checked within one log",899.6
+512 pairs,"closure, uncorrected",900.9
+512 pairs,"closure, checked within one log",898.3
+512 pairs,"closure, checked with the second execution",911.4

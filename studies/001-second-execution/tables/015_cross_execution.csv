@@ -1,0 +1,10 @@
+rule,kind,fresh_correct,fresh_wrong_without_checking,eight_call_correct,eight_call_wrong_without_checking,total
+"original agent, no change",fixed rule,860,,894,,1024
+ticket closure,learned,898,66,916,85,1024
+check within one execution,learned,896,68,916,86,1024
+drop disputed pairs,learned,896,68,917,85,1024
+"drop random pairs, mean",learned,897.6,65.75,917.6,83.75,1024
+second execution,learned,919,38,975,20,1024
+clean labels,learned,915,48,970,26,1024
+always confirm,fixed rule,663,,980,,1024
+confirm if more than one call is left,fixed rule,918,,,,1024

@@ -1,0 +1,5 @@
+comparison,test,outcome,difference_points,ci95_low,ci95_high
+second execution minus ticket closure,fresh,correct,2.05,1.17,3.03
+second execution minus ticket closure,fresh,wrong without checking,-2.73,-3.81,-1.66
+second execution minus ticket closure,eight calls,correct,5.76,4.39,7.32
+second execution minus ticket closure,eight calls,wrong without checking,-6.35,-7.91,-4.98
