@@ -1,0 +1,6 @@
+selection_rule,30b_correct_of_1136,rescued,lost,4b_correct_of_1136
+keep message,1093,0,0,996
+always hide,1078,23,38,984
+higher confidence,1094,14,13,998
+one verified verdict (learned),1095,3,1,998
+both verified verdicts,1091,3,5,998
