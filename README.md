@@ -1,6 +1,8 @@
-# Correcting false successes with cross-rollout evidence
+# Correcting false successes with cross-rollout evidence for more reliable agents
 
 Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
+
+**In short.** Agents that learn from their own successes also learn from false ones. We use evidence from another rollout to remove them. In a simulated service desk, this raises correct completions and cuts unchecked errors.
 
 **Question.** An agent is told "success" by a weak signal, such as a closed ticket or a passing sample test. Some of those successes are false. Can a second execution of the same request show which ones are false, and does removing them make the agent's next decisions better?
 
@@ -8,7 +10,7 @@ Working repo for an ICML 2027 submission. Private. Draft, nothing here is final.
 
 ## Where things stand (Dec 31, 2026)
 
-- **Supported in one simulator, and replicated on fresh requests from the same generator.** Correcting labels with a second execution raised correct completions from 898 to 919 of 1,024.
+- **Supported in one simulator, and replicated on fresh requests from the same generator.** Correcting labels with a second execution raised correct completions from 898 to 919 of 1,024. Tasks done wrong without checking first fell from 66 to 38.
 - **Not shown on public tasks.** On τ²-Bench the corrected and uncorrected policies tied.
 - **Main threat.** When waiting is cheap, always asking for confirmation does slightly better (980 vs 975). The paper has to explain when learning is worth it.
 
