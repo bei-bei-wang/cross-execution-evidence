@@ -4,7 +4,7 @@ The source project is a hackathon project by Wenjie, Ashish and Beibei (June 202
 
 **Short version.** This material supports the motivation: what the feedback says matters more than trying again. It does not yet test our main claim, because no experiment here uses a second execution to correct feedback for learning.
 
-## 1. Retrying without good feedback does not help
+## 1. Retrying without good feedback helps only a little
 
 Source: saved summaries in external/sre_ablation. The table is rebuilt by analysis/sre_feedback_table.py.
 
