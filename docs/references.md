@@ -1,15 +1,18 @@
 # References
 
-125 papers, grouped by topic. Most were collected on December 24, 2026. The year is when the first version was posted.
+128 papers, grouped by topic. Most were collected on December 24, 2026. The year is when the first version was posted.
 
-[related_work.md](related_work.md) explains how the first two differ from our work. The other papers are a reading list. Being listed here does not mean we have compared with them yet.
+[related_work.md](related_work.md) discusses the papers in the first section, plus Soteria. The other papers are a reading list. Being listed here does not mean we have compared with them yet.
 
 BibTeX for all of them: [references.bib](references.bib)
 
-## Discussed in related work (2)
+## Discussed in related work (5)
 
 - [Code Repair with LLMs gives an Exploration-Exploitation Tradeoff](https://arxiv.org/abs/2405.17503) — Tang et al., 2024 (REx)
 - [AutoHarness: improving LLM agents by automatically synthesizing a code harness](https://arxiv.org/abs/2603.03329) — Lou et al., 2026
+- [TTRL: Test-Time Reinforcement Learning](https://arxiv.org/abs/2504.16084) — Zuo et al., 2025
+- [Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference](https://arxiv.org/abs/2606.05922) — Pan et al., 2026 (RHO)
+- [SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time](https://arxiv.org/abs/2609.36580) — Cheng et al., 2026
 
 ## Hints, graders and reward-seeking (8)
 
