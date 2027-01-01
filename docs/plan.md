@@ -35,4 +35,4 @@ Compare the learned policy with "always confirm" and "confirm if calls remain", 
 
 ## Later, only if time allows
 
-An SRE incident simulator as a second environment. It separates "the metric recovered" from "the root cause is fixed". Existing scores cannot be reused because the feedback reveals the answer.
+An SRE incident simulator as a second setting. It is not ready: it cannot yet produce a false success. See [sre.md](sre.md) for the gaps and the steps needed.
